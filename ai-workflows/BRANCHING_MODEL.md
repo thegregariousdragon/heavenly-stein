@@ -12,7 +12,7 @@ Rules for `main`:
 - It should not contain half-finished canon updates.
 - It should not receive non-canon story drafts unless the repo later creates a clearly marked draft area and process.
 - It should not revive old plots, chronology, scene blocking, one-off incidents, or old prose by accident.
-- Changes should enter through pull requests.
+- Changes must enter through pull requests (direct pushes to `main` are blocked by GitHub branch protection rules).
 
 ## Standard branch types
 
