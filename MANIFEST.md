@@ -106,6 +106,7 @@ Active canon preserves worldbuilding, station layout, mechanics, law/economy/cor
 - `story-dev/opportunity-knocks/chapter-19-polish-pass-v1.md`
 - `story-dev/opportunity-knocks/chapter-20-scene-plan-v1.md`
 - `story-dev/opportunity-knocks/chapter-20-draft-v1.md`
+- `story-dev/opportunity-knocks/chapter-20-polish-pass-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v2.md`
 - `story-dev/opportunity-knocks/full-arc-polish-pass-v1.md`
