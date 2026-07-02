@@ -103,6 +103,8 @@ Active canon preserves worldbuilding, station layout, mechanics, law/economy/cor
 - `story-dev/opportunity-knocks/chapter-20-draft-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v2.md`
+- `story-dev/opportunity-knocks/full-arc-polish-pass-v1.md`
+- `story-dev/opportunity-knocks/current-draft-index-v1.md`
 - `story-dev/opportunity-knocks/candidate-canon-v1.md`
 
 ## Removed from this package
