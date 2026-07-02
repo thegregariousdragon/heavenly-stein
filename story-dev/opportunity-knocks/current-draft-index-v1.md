@@ -6,7 +6,7 @@ This file does not create active canon or active chronology.
 
 ## Purpose
 
-This index identifies the current-use prose drafts for **Opportunity Knocks** after the name-cleanup and review-pass work.
+This index identifies the current-use prose drafts for **Opportunity Knocks** after the name-cleanup, review-pass, and late-arc polish work.
 
 Older draft files remain in the repository as draft history. They should not be treated as current prose when editing, exporting, or preparing canon review.
 
@@ -29,7 +29,7 @@ Use these files for a current read-through:
 13. `story-dev/opportunity-knocks/chapter-13-draft-v1.md`
 14. `story-dev/opportunity-knocks/chapter-14-draft-v1.md`
 15. `story-dev/opportunity-knocks/chapter-15-draft-v1.md`
-16. `story-dev/opportunity-knocks/chapter-16-draft-v1.md`
+16. `story-dev/opportunity-knocks/chapter-16-draft-v2.md`
 17. `story-dev/opportunity-knocks/chapter-17-draft-v2.md`
 18. `story-dev/opportunity-knocks/chapter-18-draft-v1.md`
 19. `story-dev/opportunity-knocks/chapter-19-draft-v1.md`
@@ -43,12 +43,14 @@ The following older prose files are draft history only:
 - `story-dev/opportunity-knocks/chapter-09-draft-v2.md`
 - `story-dev/opportunity-knocks/chapter-10-draft-v2.md`
 - `story-dev/opportunity-knocks/chapter-12-draft-v2.md`
+- `story-dev/opportunity-knocks/chapter-16-draft-v1.md`
 
 The following earlier pass files remain useful as revision history, but do not replace current prose files:
 
 - `story-dev/opportunity-knocks/chapter-02-tightening-pass-v1.md`
 - `story-dev/opportunity-knocks/chapter-05-tightening-pass-v1.md`
 - `story-dev/opportunity-knocks/chapter-12-tightening-pass-v1.md`
+- `story-dev/opportunity-knocks/chapter-16-polish-pass-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v1.md`
 - `story-dev/opportunity-knocks/review-pass-v2.md`
 - `story-dev/opportunity-knocks/full-arc-polish-pass-v1.md`
