@@ -62,6 +62,7 @@ Previous story drafts and previous plots are not retained in this package. New s
 - Chapter 18 polish pass: `story-dev/opportunity-knocks/chapter-18-polish-pass-v1.md`.
 - Chapter 19 scene plan: `story-dev/opportunity-knocks/chapter-19-scene-plan-v1.md`.
 - Chapter 19 draft v1: `story-dev/opportunity-knocks/chapter-19-draft-v1.md`.
+- Chapter 19 polish pass: `story-dev/opportunity-knocks/chapter-19-polish-pass-v1.md`.
 - Chapter 20 scene plan: `story-dev/opportunity-knocks/chapter-20-scene-plan-v1.md`.
 - Chapter 20 draft v1: `story-dev/opportunity-knocks/chapter-20-draft-v1.md`.
 - Review pass v1: `story-dev/opportunity-knocks/review-pass-v1.md`.
@@ -70,4 +71,4 @@ Previous story drafts and previous plots are not retained in this package. New s
 - Candidate canon tracker: `story-dev/opportunity-knocks/candidate-canon-v1.md`.
 - Summary: Sven Andersen arrives at Der Himmelskrug with his family, the legendary racing ship *Opportunity Knocks*, and a disputed lien crisis. The Himmelskrug Run becomes a lawful path out, while Mirador agents attempt coercive seizure under Northstar pressure.
 - Canon status: not active chronology. Likely soft-canon candidates and likely story-only candidates are tiered in the candidate-canon tracker.
-- Next step: Continue late-arc prose polish with Chapter 19 review / Draft v2 decision.
+- Next step: Continue late-arc prose polish with Chapter 20 review / Draft v2 decision.
