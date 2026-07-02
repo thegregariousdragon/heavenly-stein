@@ -52,16 +52,12 @@ Before merging any PR:
 
 Do not merge a PR with conflicts. If a conflict appears, summarize the conflict and ask for the next decision.
 
-## Direct commits to main
+## Direct commits to main (Blocked by Branch Protection)
 
-Avoid direct commits to `main` except when the author explicitly requests them.
+The `main` branch is protected on GitHub. Direct pushes to `main` are physically blocked by remote branch protection rules and will fail. All changes must enter `main` through a pull request and squash merge. Do not attempt direct pushes/commits to `main`.
 
-If a direct commit happens by mistake, repair transparently:
+If a direct commit/push attempt is made by mistake and fails, switch to a topic branch and create a PR to propose the change.
 
-1. Say what happened.
-2. Revert or remove the accidental direct change.
-3. Re-create the intended change through branch and PR.
-4. Report both the mistake and the repair.
 
 ## Branch cleanup
 
