@@ -81,6 +81,7 @@ Active canon preserves worldbuilding, station layout, mechanics, law/economy/cor
 - `story-dev/opportunity-knocks/chapter-11-draft-v1.md`
 - `story-dev/opportunity-knocks/chapter-12-scene-plan-v1.md`
 - `story-dev/opportunity-knocks/chapter-12-draft-v2.md`
+- `story-dev/opportunity-knocks/chapter-12-draft-v3.md`
 - `story-dev/opportunity-knocks/chapter-12-tightening-pass-v1.md`
 - `story-dev/opportunity-knocks/chapter-13-scene-plan-v1.md`
 - `story-dev/opportunity-knocks/chapter-13-draft-v1.md`
