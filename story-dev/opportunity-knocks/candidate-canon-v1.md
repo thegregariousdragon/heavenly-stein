@@ -28,15 +28,17 @@ Reason: Oskar may recur in Starship Garage stories.
 
 Risk: Do not displace existing engineering / garage leadership roles. Keep his authority role-bounded.
 
-### Candidate canon: Calder Yim
+### Candidate canon: Tobin Yao
 
-Detail: Calder Yim is a Crew Support worker under Keisha Bell's area who witnesses and reports Mirador's coercive conduct near Services.
+Detail: Tobin Yao is a Crew Support worker under Keisha Bell's area who witnesses and reports Mirador's coercive conduct near Services.
 
 Suggested owner file: `canon/09-station-leadership.md` only if recurring; otherwise story chronology after approval.
 
-Reason: Calder may be useful as a Crew Support / Port Services perspective.
+Reason: Tobin may be useful as a Crew Support / Port Services perspective.
 
-Risk: Do not turn Calder into an action hero or department lead by implication.
+Risk: Do not turn Tobin into an action hero or department lead by implication.
+
+Name cleanup note: Tobin Yao replaces the earlier draft name Calder Yim to avoid a confusing collision with broadcast host Ren Calder.
 
 ### Candidate canon: Pia Stern
 
@@ -75,6 +77,16 @@ Suggested owner file: `canon/07-colonies-and-locations.md`, `canon/08-der-himmel
 Reason: Racecourse details are likely reusable in future Himmelskrug Run references.
 
 Risk: Do not promote racecourse geography until Flight Control, local-space geography, and route-safety implications are checked. These are sanctioned race features, not uncontrolled hazards or illegal stunts.
+
+### Candidate canon: Nessa Rook
+
+Detail: Nessa Rook is a story-local Race Ops coordinator for the Himmelskrug Run draft.
+
+Suggested owner file: `canon/12-story-chronology.md` only if the story is approved and she needs to be referenced later.
+
+Reason: She keeps Race Ops distinct in the clearance/start chapters without reusing canon character Lian Zhou or near-colliding with Garage Ops technician Meera.
+
+Risk: Keep Nessa story-local unless future Race Ops stories need her.
 
 ## Likely story-only candidates
 
@@ -119,3 +131,4 @@ Risk if promoted: Broadcast/media canon already has structures; avoid extra recu
 - Do not promote racecourse geography until Flight Control and local-space geography details are checked.
 - Do not promote *Opportunity Knocks* berth details until Starship Garage pride-of-place and public-access rules are checked.
 - Do not promote Northstar or Brindlehook Junction unless future stories need them.
+- Do not promote Nessa Rook, Tobin Yao, or other support names until the corrected full draft is accepted.
