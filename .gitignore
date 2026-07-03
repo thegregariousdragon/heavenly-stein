@@ -1,0 +1,28 @@
+# Operating System Clutter
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*~
+.fuse_hidden*
+
+# VS Code User State
+.vscode/
+
+# Deno Cache
+.deno/
+
+# Python Cache & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+
+# Generated Reader/Publication Formats (Ebooks)
+*.epub
+*.pdf
+*.mobi
+*.docx
+*.odt
