@@ -82,13 +82,13 @@ Mark any that should matter.
 
 Required scene, joke, line, location, object, character beat, continuity point, or emotional turn:
 
-- 
+-
 
 ### Must avoid
 
 Things not to use, characters who should not appear, tones to avoid, or continuity risks to watch:
 
-- 
+-
 
 ### Ending preference
 

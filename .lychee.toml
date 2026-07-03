@@ -16,5 +16,4 @@ exclude = [
 
 # The repo is mostly local Markdown. Treat mailto and localhost-like placeholders
 # as intentionally non-web links when they appear in examples.
-exclude_mail = true
 exclude_loopback = true
