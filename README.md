@@ -26,6 +26,16 @@ Use [`ACCESSIBILITY.md`](ACCESSIBILITY.md) for screen-reader navigation notes, r
 
 Markdown files are the editable source of truth. Use [`CANON_INDEX.md`](CANON_INDEX.md) for reading order, [`canon/README.md`](canon/README.md) for canon-only folder traversal, and [`quick-reference/QUICK_START.md`](quick-reference/QUICK_START.md) for a fast orientation.
 
+## Local Tooling and Setup
+
+To work in this repository locally (either as a human writer or an AI assistant), the following tools are required:
+
+1. **Git:** For version control.
+2. **GitHub CLI (`gh`):** Required for branch creation, pull requests, and merging changes according to the repository's branching model.
+3. **Deno:** Required for running local Markdown checks. You can run `deno task lint` to scan for formatting/accessibility issues, or `deno task lint:fix` to automatically correct them.
+4. **Pandoc:** Required for generating reader-facing publication files (like EPUB or PDF) from the Markdown source.
+5. **Python:** Required for executing custom utility scripts and story development helper tools.
+
 ## Using this repo with AI
 
 For human-facing instructions on using this repo with an AI assistant, start with [`ai-workflows/HUMAN_USER_GUIDE.md`](ai-workflows/HUMAN_USER_GUIDE.md).
