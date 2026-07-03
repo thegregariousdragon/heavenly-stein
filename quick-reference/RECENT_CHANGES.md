@@ -1,5 +1,9 @@
 # Recent Changes
 
+## Backup VS Code workspace file
+
+Added the `heavenly-stein.code-workspace` file to the repository root to ensure the workspace configuration is backed up and available when switching machines.
+
 ## Opening the Stein chronology start
 
 `Opening the Stein` is now the first locked event in the rebuilt active chronology.
