@@ -42,6 +42,8 @@ Guidelines:
 - Keep link text descriptive enough for screen-reader link lists. A filename is acceptable when the filename itself is the useful destination label.
 - Do not change canon wording, hierarchy, or meaning during a link-cleanup pass.
 - Treat link cleanup as documentation/accessibility work, not canon promotion.
+- Never use bare URLs (e.g., `https://...`) without descriptive link text. Bare URLs read letter-by-letter and create severe noise for screen-reader users.
+- Automated link checking is strictly enforced in CI. All internal relative links must resolve correctly, or the pull request will fail.
 
 ## Screen-reader formatting policy
 
@@ -50,6 +52,9 @@ Guidelines:
 - For station descriptions, include sound, smell/air, surface, and route access when they matter.
 - Avoid long unbroken paragraphs in future canon updates.
 - When adding a new station area, include its public status, authority owner, route access, surface feel, lighting, air/smell rules, and sound profile.
+- Every Markdown file must begin with a top-level heading (`# Title`) on the first line so readers immediately understand the document's purpose upon opening it.
+- All images must include descriptive alternative text. Images without alt text are completely invisible to screen readers.
+- These structural and formatting rules are strictly enforced by automated CI checks on all pull requests.
 
 ## Useful search terms
 
