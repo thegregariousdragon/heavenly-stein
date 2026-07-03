@@ -62,39 +62,38 @@ jobs:
           fi
 
   markdownlint:
-    name: Markdown lint informational
+    name: Markdown lint
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Run markdownlint without blocking
+      - name: Run markdownlint
         shell: bash
         run: |
           set -euo pipefail
-          npx --yes markdownlint-cli@0.45.0 --config .markdownlint.json "**/*.md" || true
+          npx --yes markdownlint-cli@0.45.0 --config .markdownlint.json "**/*.md"
 
-      - name: Summarize informational Markdown lint
+      - name: Summarize Markdown lint strictness
         shell: bash
         run: |
-          echo "Markdown linting is informational during baseline stabilization."
+          echo "Markdown linting is now strict."
 
   link-check:
-    name: Link check informational
+    name: Link check
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Check Markdown links without blocking
+      - name: Check Markdown links
         uses: lycheeverse/lychee-action@v2
-        continue-on-error: true
         with:
-          args: --config .lychee.toml "**/*.md"
+          args: --offline --config .lychee.toml "**/*.md"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Summarize informational link check
+      - name: Summarize link check strictness
         shell: bash
         run: |
-          echo "Link checking is informational during baseline stabilization."
+          echo "Link checking is now strict and offline only."

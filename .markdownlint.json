@@ -17,9 +17,10 @@
   "MD027": true,
   "MD028": true,
   "MD031": true,
-  "MD034": false,
+  "MD034": true,
   "MD040": false,
-  "MD041": false,
+  "MD041": true,
+  "MD045": true,
   "MD047": true,
   "MD048": {
     "style": "backtick"

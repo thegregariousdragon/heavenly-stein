@@ -84,7 +84,7 @@ If station institutions matter, list which ones:
 
 List names, roles, and what each person wants in the scene:
 
-- 
+-
 
 ## Tone target
 
@@ -126,7 +126,7 @@ Likely packs:
 
 List known risks:
 
-- 
+-
 
 ## Candidate canon created by this idea
 
@@ -143,8 +143,8 @@ Risk: <possible conflict or uncertainty>
 
 List anything the draft or revision should avoid:
 
-- 
+-
 
 ## Open questions
 
-- 
+-
