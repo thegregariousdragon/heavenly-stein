@@ -55,6 +55,7 @@ Guidelines:
 - Every Markdown file must begin with a top-level heading (`# Title`) on the first line so readers immediately understand the document's purpose upon opening it.
 - All images must include descriptive alternative text. Images without alt text are completely invisible to screen readers.
 - These structural and formatting rules are strictly enforced by automated CI checks on all pull requests.
+- You can run these checks locally before committing by running `deno task lint` (or `deno task lint:fix` to automatically correct formatting).
 
 ## Useful search terms
 

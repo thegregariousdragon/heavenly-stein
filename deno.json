@@ -1,0 +1,6 @@
+{
+  "tasks": {
+    "lint": "deno run -A npm:markdownlint-cli@0.45.0 --config .markdownlint.json \"**/*.md\"",
+    "lint:fix": "deno run -A npm:markdownlint-cli@0.45.0 --fix --config .markdownlint.json \"**/*.md\""
+  }
+}
