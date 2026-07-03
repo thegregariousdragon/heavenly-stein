@@ -65,3 +65,7 @@ Drafts, examples, and planning notes are not canon by default. New durable facts
 - [`canon/17-character-personality-and-scene-fingerprints.md`](canon/17-character-personality-and-scene-fingerprints.md)
 - [`quick-reference/CHARACTER_QUICK_CARDS.md`](quick-reference/CHARACTER_QUICK_CARDS.md)
 - [`quick-reference/SHORTHAND_DECODER.md`](quick-reference/SHORTHAND_DECODER.md)
+
+## License
+
+This project is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](LICENSE).
