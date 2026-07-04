@@ -204,13 +204,7 @@ Never fast toward a newly opened cargo bay with an anxious owner, an old cradle,
 
 *Opportunity Knocks* emerged under passive tow.
 
-No power.
-
-No lights.
-
-No cockpit wake.
-
-No little dramatic flutter of systems that would have made half the garage believe in fate and the other half file a complaint.
+She came under passive tow with no power, no lights, no cockpit wake, and no little dramatic flutter of systems that would have made half the garage believe in fate and the other half file a complaint.
 
 Just station tow pads taking the cradle load, slow and clean, inch by inch.
 

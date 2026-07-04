@@ -91,6 +91,8 @@ Use narrative capability profiles, not old exact stat blocks.
 - Komm Her Und Stirb Schnell: Hammerhead; heavy command fortress; its arrival changes the war.
 - Das Geht Schnell: Triad; arrives before the disaster finishes happening.
 - Nur Für Den Fall: armed expedition cutter; survives, shields, disables, escapes; not a warship, also not not a warship; may use a controlled Starship Garage long-stay cutter berth when safed, declared, and logged.
+- Opportunity Knocks: legendary racing ship; private Andersen family property. Normally rests in a protected Starship Garage berth with controlled visual access and no public physical access. Coordinated pitch, yaw, and roll are required to fly her narrow profile at speed.
+- Second Breakfast (formerly Last Good Haul): patched old freighter; sold by the Andersen family to Tamsin and Keo Orr of Brindlehook Junction. Used for clean route freight.
 
 ## Starship systems
 

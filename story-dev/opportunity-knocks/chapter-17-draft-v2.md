@@ -418,21 +418,13 @@ Feli typed a note.
 
 The statement went out at 11:32 station time.
 
-Not as a broadcast interruption.
-
-Not as a spectacle.
-
-Not as a family seated under lights while strangers tried to extract tears on schedule.
+It went out not as a broadcast interruption or a spectacle, and certainly not with the family seated under lights while strangers tried to extract tears on schedule.
 
 It appeared first on Der Himmelskrug’s official race-update channel, under Feli’s authorization and Compliance review. The public feed picked it up four minutes later.
 
 Ren Calder read the beginning on air.
 
-His voice was less polished than usual.
-
-Not unprofessional.
-
-Just less polished.
+His voice was less polished than usual—not unprofessional, just less polished.
 
 “Sven Andersen and his family have released a statement through Der Himmelskrug Communications. We will read from it, with the family’s stated privacy boundaries respected.”
 

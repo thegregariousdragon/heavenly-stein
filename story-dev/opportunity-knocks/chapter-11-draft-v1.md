@@ -324,13 +324,7 @@ Pavel looked at Oskar. “Engineering has contributed.”
 
 Oskar nodded. “Log it.”
 
-Sven watched them work.
-
-Not touching.
-
-Not commanding.
-
-Not pretending he understood everything because he understood the ship’s old jokes.
+Sven watched them work—not touching, not commanding, and not pretending he understood everything because he understood the ship’s old jokes.
 
 That had become Oskar’s first rule for him.
 
@@ -386,13 +380,7 @@ Pilots wanted answers.
 
 Repair chiefs wanted boundaries.
 
-By midday, the first retune was ready for passive comparison.
-
-No power.
-
-No actuator movement.
-
-No romance.
+By midday, the first retune was ready for passive comparison, with no power, no actuator movement, and no romance.
 
 Meera loaded the combined attitude profile.
 
@@ -874,13 +862,7 @@ Of course.
 
 They ran it again.
 
-On the sixth day, *Opportunity Knocks* passed Garage Ops inspection.
-
-No music played.
-
-No one announced it to the public.
-
-No one wheeled the ship under flattering lights.
+On the sixth day, *Opportunity Knocks* passed Garage Ops inspection. No music played, no one announced it to the public, and no one wheeled the ship under flattering lights.
 
 The inspection packet was twelve sections, three appendices, four departmental acknowledgments, a privacy lock, and enough signatures to make Freya respect it before she knew what it said.
 
@@ -1090,13 +1072,7 @@ Sven lifted the inspection slate because it was what he had.
 
 Nora lifted moon-bear, who had no authority but considerable presence.
 
-No one said victory.
-
-No one said miracle.
-
-No one said saved.
-
-For one quiet station evening, the Andersen family celebrated the exact size of the truth they had earned.
+No one said victory, miracle, or saved. For one quiet station evening, the Andersen family celebrated the exact size of the truth they had earned.
 
 The ship had answered honestly.
 

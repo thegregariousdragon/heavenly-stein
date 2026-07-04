@@ -2,6 +2,8 @@
 
 This is the assembled current draft of **Opportunity Knocks**, containing Chapters 1 to 20.
 
+---
+
 ## Chapter 1: Last Good Haul
 
 
@@ -4802,9 +4804,7 @@ Small marks made people underestimate the cost of what they represented.
 
 That was what bothered Callum most.
 
-Not the debt. Debt was weather.
-
-Not the family. Families were leverage with names.
+He did not care about the debt, which was just weather, or the family, who were merely leverage with names.
 
 The problem was that Sven Andersen had left clean.
 
@@ -5739,11 +5739,7 @@ Lower handle.
 
 Starship Garage side.
 
-Not public arrival.
-
-Not a tourist dock.
-
-Not shame, he told himself.
+This was lower-handle, Starship Garage side—not public arrival, not a tourist dock, and not shame, he told himself.
 
 Routing.
 
@@ -5817,11 +5813,7 @@ The power sag deepened for one cycle, recovered on the second, and made a noise 
 
 "Logged," Flight Control said. "Continue."
 
-No panic.
-
-No scolding.
-
-No sentimental encouragement.
+There was no panic, no scolding, and no sentimental encouragement—just the word logged.
 
 Just logged.
 
@@ -5877,13 +5869,7 @@ Not physically like a mouth. Sven disliked that his mind supplied the comparison
 
 The old freighter moved into the guidance field.
 
-Sven felt every delayed correction.
-
-Not bad.
-
-Not worsening.
-
-Not pretty.
+Sven felt every delayed correction—not bad or worsening, but not pretty either.
 
 He did not overcorrect.
 
@@ -5981,11 +5967,7 @@ Starship Garage: controlled ship access only.
 
 Restricted Works: restricted hazardous operations.
 
-No casual descent.
-
-No public shortcut.
-
-No behind-the-beer miracle.
+There was no casual descent, no public shortcut, and no behind-the-beer miracle for an unauthorized visitor.
 
 Callum had to admit the signage was good.
 
@@ -6117,15 +6099,7 @@ The attendant laughed, which was useful and therefore irritating.
 
 Callum cleared decontamination mist. It smelled faintly of citrus, metal, and institutional optimism. Customs confirmation took his bag scan, found clothing, toiletries, a public race scarf he had purchased because Ilya had said cover identities required sacrifice, and a data slate clean enough to insult the profession.
 
-He was released through the public gate into a controlled entrance corridor.
-
-Not directly into the taproom.
-
-Not directly into chaos.
-
-Corridor first.
-
-Then threshold.
+He was released not directly into the taproom or chaos, but into a controlled corridor first, then a threshold, before Hospitality Level 1 opened ahead.
 
 Then Hospitality Level 1 opened ahead.
 
@@ -6456,13 +6430,7 @@ Never fast toward a newly opened cargo bay with an anxious owner, an old cradle,
 
 *Opportunity Knocks* emerged under passive tow.
 
-No power.
-
-No lights.
-
-No cockpit wake.
-
-No little dramatic flutter of systems that would have made half the garage believe in fate and the other half file a complaint.
+She came under passive tow with no power, no lights, no cockpit wake, and no little dramatic flutter of systems that would have made half the garage believe in fate and the other half file a complaint.
 
 Just station tow pads taking the cradle load, slow and clean, inch by inch.
 
@@ -7319,13 +7287,7 @@ Rolf read it once.
 
 "Port-forward historical asymmetry," he said.
 
-Not *Opportunity Knocks*.
-
-Not Andersen.
-
-Not the Run.
-
-Port-forward historical asymmetry.
+He did not name *Opportunity Knocks*, the Andersen family, or the Run. He simply called it port-forward historical asymmetry.
 
 Feli could have kissed him professionally.
 
@@ -8861,11 +8823,7 @@ Owner materially assisted reproduction by identifying transition profile from fa
 
 He reviewed it.
 
-No adjectives.
-
-No worship.
-
-No accidental invitation for Heinz to arrive at speed carrying opinions and feelings in equal volume.
+There were no adjectives, no worship, and no accidental invitation for Heinz to arrive at speed carrying opinions and feelings in equal volume.
 
 Acceptable.
 
@@ -8999,13 +8957,7 @@ This time it became a real, brief smile.
 
 Oskar chose not to comment on it, because fragile things sometimes survived better without applause.
 
-Behind them, *Opportunity Knocks* waited under the lights.
-
-Not cleared.
-
-Not condemned.
-
-No longer pretending to be fine.
+Behind them, *Opportunity Knocks* waited under the lights—not cleared, not condemned, but no longer pretending to be fine.
 
 The diagnostic display held the late line in place: a tiny delay, a narrow hesitation, a small old truth arriving just after the pilot’s hand expected it.
 
@@ -9244,9 +9196,7 @@ Oskar pointed at Meera.
 
 Meera brought up a restricted internal course-risk display.
 
-Not the public Himmelskrug Run map.
-
-Not the bright festival version with animated lines, sponsor-safe labels, and a cheerful rendering of The Last Pour that made civilians believe physics had agreed to be festive.
+This was not the public Himmelskrug Run map, not the bright festival version with animated lines, sponsor-safe labels, and a cheerful rendering of The Last Pour that made civilians believe physics had agreed to be festive.
 
 This was the working version.
 
@@ -9270,13 +9220,7 @@ Small hesitation.
 
 A line arriving after the pilot expected it.
 
-Then she layered in course-risk categories.
-
-Not race prediction.
-
-Not eligibility.
-
-Risk categories.
+Then she layered in the actual course-risk categories rather than race predictions or eligibility status.
 
 Kaltmond came first.
 
@@ -9994,25 +9938,11 @@ Oskar pointed toward the archive display.
 
 Sven looked from the pointer to *Opportunity Knocks*.
 
-The ship waited under the lights.
-
-Not cleared.
-
-Not promised.
-
-Not condemned.
-
-Surrounded by people who refused to love her carelessly.
+The ship waited under the lights—not cleared, not promised, and not condemned, but surrounded by people who refused to love her carelessly.
 
 Sven turned back to the archive.
 
-“Yes,” he said.
-
-Not loud.
-
-Not triumphant.
-
-Useful.
+“Yes,” he said, not loud or triumphant, but simply useful.
 
 Oskar returned to the work order. Rolf began muttering about fixture tolerances. Heinz began writing a flight-handling note so carefully that Feli only had to delete two sentences. Amara told someone in Flight Control that no, preliminary eligibility did not mean practice access, and yes, she would personally haunt the form queue if anyone pretended otherwise. Keisha sent soup status. Meera and Kiri rebuilt the archive mapping. Pavel labeled a file LAZY COW - TRANSLATED, then changed it to COMBINED TRANSITION DELAY PROFILE before Oskar could see.
 
@@ -10022,15 +9952,7 @@ He allowed it.
 
 For now.
 
-On the handling pads, *Opportunity Knocks* remained powered down while the work began around her.
-
-Not a shrine.
-
-Not a miracle.
-
-Not a prize.
-
-A dangerous, beloved, repairable machine.
+On the handling pads, *Opportunity Knocks* remained powered down while the work began around her—not as a shrine, a miracle, or a prize, but as a dangerous, beloved, and repairable machine.
 
 And this time, Sven Andersen was not outside the glass waiting to be judged.
 
@@ -12505,13 +12427,7 @@ Pavel looked at Oskar. “Engineering has contributed.”
 
 Oskar nodded. “Log it.”
 
-Sven watched them work.
-
-Not touching.
-
-Not commanding.
-
-Not pretending he understood everything because he understood the ship’s old jokes.
+Sven watched them work—not touching, not commanding, and not pretending he understood everything because he understood the ship’s old jokes.
 
 That had become Oskar’s first rule for him.
 
@@ -12567,13 +12483,7 @@ Pilots wanted answers.
 
 Repair chiefs wanted boundaries.
 
-By midday, the first retune was ready for passive comparison.
-
-No power.
-
-No actuator movement.
-
-No romance.
+By midday, the first retune was ready for passive comparison, with no power, no actuator movement, and no romance.
 
 Meera loaded the combined attitude profile.
 
@@ -13055,13 +12965,7 @@ Of course.
 
 They ran it again.
 
-On the sixth day, *Opportunity Knocks* passed Garage Ops inspection.
-
-No music played.
-
-No one announced it to the public.
-
-No one wheeled the ship under flattering lights.
+On the sixth day, *Opportunity Knocks* passed Garage Ops inspection. No music played, no one announced it to the public, and no one wheeled the ship under flattering lights.
 
 The inspection packet was twelve sections, three appendices, four departmental acknowledgments, a privacy lock, and enough signatures to make Freya respect it before she knew what it said.
 
@@ -13271,13 +13175,7 @@ Sven lifted the inspection slate because it was what he had.
 
 Nora lifted moon-bear, who had no authority but considerable presence.
 
-No one said victory.
-
-No one said miracle.
-
-No one said saved.
-
-For one quiet station evening, the Andersen family celebrated the exact size of the truth they had earned.
+No one said victory, miracle, or saved. For one quiet station evening, the Andersen family celebrated the exact size of the truth they had earned.
 
 The ship had answered honestly.
 
@@ -13533,13 +13431,7 @@ The part that touched him.
 
 “Do you believe that?”
 
-He looked at her then.
-
-Not offended.
-
-Not desperate.
-
-Tired enough to be honest.
+He looked at her then—not offended or desperate, but tired enough to be honest.
 
 “I am trying to. I think I believe it more than I would have six days ago.”
 
@@ -13692,13 +13584,7 @@ Yaw.
 
 Roll.
 
-The ship answered on time.
-
-Not perfectly smooth.
-
-Not showy.
-
-Honest.
+The ship answered on time—not perfectly smooth or showy, but honest.
 
 Amara watched the line return.
 
@@ -14158,21 +14044,11 @@ She laughed once, old and bright.
 
 In the cockpit, Sven sat strapped into the ship his grandfather had made loud, his father had made honest, and he had almost lost before learning how many people a safety system could include.
 
-*Opportunity Knocks* hummed around him.
-
-Not late.
-
-Not pretty.
-
-Honest.
+*Opportunity Knocks* hummed around him—not late, not pretty, but honest.
 
 The repaired feedback profile lived under his hands like a conversation that had stopped trying to flatter him.
 
-He moved his fingers once.
-
-Not an input.
-
-A greeting.
+He moved his fingers once, not as a control input, but as a simple greeting.
 
 The ship answered with the legal nothing of a safed pre-start state.
 
@@ -18052,21 +17928,13 @@ Feli typed a note.
 
 The statement went out at 11:32 station time.
 
-Not as a broadcast interruption.
-
-Not as a spectacle.
-
-Not as a family seated under lights while strangers tried to extract tears on schedule.
+It went out not as a broadcast interruption or a spectacle, and certainly not with the family seated under lights while strangers tried to extract tears on schedule.
 
 It appeared first on Der Himmelskrug’s official race-update channel, under Feli’s authorization and Compliance review. The public feed picked it up four minutes later.
 
 Ren Calder read the beginning on air.
 
-His voice was less polished than usual.
-
-Not unprofessional.
-
-Just less polished.
+His voice was less polished than usual—not unprofessional, just less polished.
 
 “Sven Andersen and his family have released a statement through Der Himmelskrug Communications. We will read from it, with the family’s stated privacy boundaries respected.”
 
@@ -18403,7 +18271,7 @@ Now another door was waiting.
 ## Chapter 18: A Place to Stay
 
 
-Oskar Teague began the meeting by looking at Sven Andersen and saying, “You remain inconvenient.”
+Three days after their public statement was released, Oskar Teague began the meeting by looking at Sven Andersen and saying, “You remain inconvenient.”
 
 Sven, who had spent the walk from Crew Support to the private meeting room imagining at least six ways a formal offer could turn into a mistake, found this oddly calming.
 
@@ -18415,13 +18283,7 @@ Ingrid sat on Sven’s other side with moon-bear’s paper crown in her coat poc
 
 Across the table sat Oskar, Rolf Petersen, and Keisha Bell.
 
-No Heinz.
-
-No cameras.
-
-No public-feed anything.
-
-No congratulatory banner.
+There was no Heinz, no cameras, no public-feed setup, and no congratulatory banner.
 
 The room had water, chairs, a privacy light, and one small sign near the door that read:
 
@@ -18627,15 +18489,7 @@ Oskar said, “Also, Garage Ops needs people who can hear old ships without wors
 
 Sven looked up.
 
-Oskar’s face remained entirely Oskar.
-
-No softness visible.
-
-No rescue.
-
-No pity.
-
-Just a door, ugly and useful and real.
+Oskar’s face remained entirely his own—no softness visible, no rescue, and no pity. Just a door, ugly and useful and real.
 
 Sven said, “This is not because I won.”
 
@@ -18765,15 +18619,7 @@ Nora came to the table. “Do we live here now?”
 
 Freya’s answer caught in her throat.
 
-There it was.
-
-Not paperwork.
-
-Not salary.
-
-Not title protection.
-
-The actual question wearing a child’s voice.
+There it was: not paperwork, not salary, not title protection—just the actual question wearing a child’s voice.
 
 Sven looked at Freya.
 
@@ -19414,7 +19260,7 @@ But for the first time, *Last Good Haul* was being prepared for one.
 ## Chapter 19: Second Breakfast
 
 
-Freya Andersen looked at the sale packet for *Last Good Haul* and said, “This may be too honest to sell.”
+Two weeks later, with their transitional housing finally settled, Freya Andersen looked at the sale packet for *Last Good Haul* and said, “This may be too honest to sell.”
 
 Sven glanced up from the maintenance appendix.
 
@@ -19458,15 +19304,7 @@ Sven leaned closer to Freya and whispered, “I think we should accept the gift 
 
 The buyer review room sat beside the Starship Garage’s clean-side commercial-transfer office. It had a table, four chairs, a wall display, a privacy indicator, and a view through reinforced interior glass toward the controlled berth where *Last Good Haul* waited under working lights.
 
-The freighter looked better than it had any right to.
-
-Not young.
-
-Not pretty.
-
-Not transformed.
-
-Better.
+The freighter looked better than it had any right to—not young, not pretty, and not transformed, but simply better.
 
 Panels sealed. Cargo door seated. Registry lights repaired. Utility scarring cleaned but not hidden. The old hull still wore its work history plainly, which Freya preferred. Polished lies had nearly cost them everything.
 
@@ -19602,15 +19440,7 @@ Keo relaxed by one millimeter.
 
 Freya watched Tamsin watch the room.
 
-Not greedy.
-
-Not dazzled.
-
-Not trying to make the freighter into a legend because it had once carried a famous racing craft.
-
-Cautious.
-
-Good.
+They were not greedy or dazzled, and they weren't trying to make the freighter into a legend simply because it had once carried a famous racing craft. They were cautious. That was good.
 
 Tamsin opened their copy of the packet.
 
@@ -20035,15 +19865,7 @@ Tamsin whispered back, “I heard.”
 
 Sven stood with Freya, Ingrid, and Nora at the approved viewing line.
 
-No chase.
-
-No creditor alert.
-
-No hurried departure.
-
-No hidden racing craft strapped in the bay.
-
-No family pretending an old ship was more reliable than fear.
+There was no chase, no creditor alerts, and no hurried departure; no hidden racing craft strapped in the bay, and no family pretending an old ship was more reliable than fear.
 
 Just a repaired freighter, an honest packet, and new owners who knew what they were taking into the dark.
 
@@ -20120,7 +19942,7 @@ And this time, no one had needed to run.
 ## Chapter 20: Opportunity Rests
 
 
-Oskar Teague refused to call it a shrine.
+A week after *Second Breakfast* departed, Oskar Teague refused to call it a shrine.
 
 “No,” he said.
 
@@ -20150,11 +19972,7 @@ Old frame.
 
 Freshly logged repairs.
 
-No active public display.
-
-No open access.
-
-No theatrical lighting, despite what three unauthorized race-week souvenir vendors had suggested in messages Feli had intercepted and handled with what she called professional restraint and Mara called useful menace.
+There was no active public display, no open access, and no theatrical lighting, despite what three unauthorized race-week souvenir vendors had suggested in messages Feli had intercepted and handled with what she called professional restraint and Mara called useful menace.
 
 The berth lights were practical.
 
@@ -20222,9 +20040,9 @@ Freya continued through the list.
 
 “Employee-owner conflict review active.”
 
-Rolf Petersen, who had been quiet beside the console with the expression of a structural engineer watching a good bracket finally meet a correct load path, spoke.
+Rolf Petersen, who had been quiet beside the console with the expression of a structural engineer watching a good bracket finally meet a correct load path, nodded.
 
-“Sven’s employment does not grant inspection authority over his own craft. He may participate as owner-representative under approved boundaries. He may not serve as sole diagnostic authority, clearance recommender, or maintenance approver where conflict exists.”
+“The system enforces the separation,” Rolf said. “Sven may participate as owner-representative under logged boundaries, but the diagnostic authority and clearance recommendation belong to the shift crew.”
 
 Sven nodded.
 
@@ -20238,13 +20056,7 @@ Sven gave that the respect it deserved.
 
 “Also fair.”
 
-Freya approved the settings one by one.
-
-Not quickly.
-
-Not ceremonially.
-
-Properly.
+Freya approved the settings one by one, not with ceremony or haste, but properly.
 
 When the final confirmation appeared, the berth status changed.
 
@@ -20548,13 +20360,7 @@ Continues.
 
 He liked it more than he expected.
 
-Freya, Ingrid, and Nora came to the protected viewing point after Sven’s shift release.
-
-Not to the working berth.
-
-Not onto the floor.
-
-Not as an exception smuggled through affection.
+Freya, Ingrid, and Nora came to the approved viewing point after Sven’s shift release, rather than the working berth or the floor itself, refusing any exception smuggled through affection.
 
 Keisha brought them through the approved route with a temporary family-access window and a privacy notation Feli had preemptively defended from anyone with a camera.
 

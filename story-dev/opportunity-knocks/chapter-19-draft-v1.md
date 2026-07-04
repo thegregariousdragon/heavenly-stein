@@ -6,7 +6,7 @@ This chapter draft does not create active canon or active chronology. It is work
 
 ## Second Breakfast
 
-Freya Andersen looked at the sale packet for *Last Good Haul* and said, “This may be too honest to sell.”
+Two weeks later, with their transitional housing finally settled, Freya Andersen looked at the sale packet for *Last Good Haul* and said, “This may be too honest to sell.”
 
 Sven glanced up from the maintenance appendix.
 
@@ -50,15 +50,7 @@ Sven leaned closer to Freya and whispered, “I think we should accept the gift 
 
 The buyer review room sat beside the Starship Garage’s clean-side commercial-transfer office. It had a table, four chairs, a wall display, a privacy indicator, and a view through reinforced interior glass toward the controlled berth where *Last Good Haul* waited under working lights.
 
-The freighter looked better than it had any right to.
-
-Not young.
-
-Not pretty.
-
-Not transformed.
-
-Better.
+The freighter looked better than it had any right to—not young, not pretty, and not transformed, but simply better.
 
 Panels sealed. Cargo door seated. Registry lights repaired. Utility scarring cleaned but not hidden. The old hull still wore its work history plainly, which Freya preferred. Polished lies had nearly cost them everything.
 
@@ -194,15 +186,7 @@ Keo relaxed by one millimeter.
 
 Freya watched Tamsin watch the room.
 
-Not greedy.
-
-Not dazzled.
-
-Not trying to make the freighter into a legend because it had once carried a famous racing craft.
-
-Cautious.
-
-Good.
+They were not greedy or dazzled, and they weren't trying to make the freighter into a legend simply because it had once carried a famous racing craft. They were cautious. That was good.
 
 Tamsin opened their copy of the packet.
 
@@ -627,15 +611,7 @@ Tamsin whispered back, “I heard.”
 
 Sven stood with Freya, Ingrid, and Nora at the approved viewing line.
 
-No chase.
-
-No creditor alert.
-
-No hurried departure.
-
-No hidden racing craft strapped in the bay.
-
-No family pretending an old ship was more reliable than fear.
+There was no chase, no creditor alerts, and no hurried departure; no hidden racing craft strapped in the bay, and no family pretending an old ship was more reliable than fear.
 
 Just a repaired freighter, an honest packet, and new owners who knew what they were taking into the dark.
 

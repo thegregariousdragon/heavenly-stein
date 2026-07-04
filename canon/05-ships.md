@@ -55,6 +55,14 @@ For non-weapon starship systems, use `canon/20-starship-systems.md`. This file f
     Explorer-like range/self-sufficiency with limited Decimator-like teeth. Not primarily a warship;
     doctrine is survive, shield, disable, and escape.
 
+- **:** Opportunity Knocks
+  - **:** High-performance racing craft; private Andersen family property. Normally rests in a protected Starship Garage berth with controlled visual access and no public physical access.
+  - **:** Legendary retired-class speed machine with a red-gold stripe and old frame resonance. She requires coordinated pitch, yaw, and roll to present her narrow profile at speed.
+
+- **:** Second Breakfast (formerly Last Good Haul)
+  - **:** Patched old freighter; sold by the Andersen family to Tamsin and Keo Orr of Brindlehook Junction.
+  - **:** A mechanically questionable, honest small freighter with a repaired cargo door and stable-but-cautious power systems. Used for clean route freight.
+
 ## Ship Capability Canon
 
 Older exact numerical ship-performance entries are no longer controlling

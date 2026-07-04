@@ -6,7 +6,7 @@ This chapter draft does not create active canon or active chronology. It is work
 
 ## A Place to Stay
 
-Oskar Teague began the meeting by looking at Sven Andersen and saying, “You remain inconvenient.”
+Three days after their public statement was released, Oskar Teague began the meeting by looking at Sven Andersen and saying, “You remain inconvenient.”
 
 Sven, who had spent the walk from Crew Support to the private meeting room imagining at least six ways a formal offer could turn into a mistake, found this oddly calming.
 
@@ -18,13 +18,7 @@ Ingrid sat on Sven’s other side with moon-bear’s paper crown in her coat poc
 
 Across the table sat Oskar, Rolf Petersen, and Keisha Bell.
 
-No Heinz.
-
-No cameras.
-
-No public-feed anything.
-
-No congratulatory banner.
+There was no Heinz, no cameras, no public-feed setup, and no congratulatory banner.
 
 The room had water, chairs, a privacy light, and one small sign near the door that read:
 
@@ -230,15 +224,7 @@ Oskar said, “Also, Garage Ops needs people who can hear old ships without wors
 
 Sven looked up.
 
-Oskar’s face remained entirely Oskar.
-
-No softness visible.
-
-No rescue.
-
-No pity.
-
-Just a door, ugly and useful and real.
+Oskar’s face remained entirely his own—no softness visible, no rescue, and no pity. Just a door, ugly and useful and real.
 
 Sven said, “This is not because I won.”
 
@@ -368,15 +354,7 @@ Nora came to the table. “Do we live here now?”
 
 Freya’s answer caught in her throat.
 
-There it was.
-
-Not paperwork.
-
-Not salary.
-
-Not title protection.
-
-The actual question wearing a child’s voice.
+There it was: not paperwork, not salary, not title protection—just the actual question wearing a child’s voice.
 
 Sven looked at Freya.
 

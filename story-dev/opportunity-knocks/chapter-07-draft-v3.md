@@ -717,11 +717,7 @@ Owner materially assisted reproduction by identifying transition profile from fa
 
 He reviewed it.
 
-No adjectives.
-
-No worship.
-
-No accidental invitation for Heinz to arrive at speed carrying opinions and feelings in equal volume.
+There were no adjectives, no worship, and no accidental invitation for Heinz to arrive at speed carrying opinions and feelings in equal volume.
 
 Acceptable.
 
@@ -855,13 +851,7 @@ This time it became a real, brief smile.
 
 Oskar chose not to comment on it, because fragile things sometimes survived better without applause.
 
-Behind them, *Opportunity Knocks* waited under the lights.
-
-Not cleared.
-
-Not condemned.
-
-No longer pretending to be fine.
+Behind them, *Opportunity Knocks* waited under the lights—not cleared, not condemned, but no longer pretending to be fine.
 
 The diagnostic display held the late line in place: a tiny delay, a narrow hesitation, a small old truth arriving just after the pilot’s hand expected it.
 

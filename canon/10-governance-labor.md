@@ -121,12 +121,13 @@ treated as the Coreward board representative unless later canon changes
 this.
 
 Established Guild figures: Greta Mahlberg, taproom shift lead turned
-Guild chair and elected Station Staff Representative; and Ivo Marquez,
-clean-garage/maintenance safety steward. Greta is direct, practical, not
-easily charmed, respectful of the station but willing to challenge senior
-staff. Ivo’s line: “A tired technician is a maintenance fault with
-shoes.” Greta’s line: “We are not anti-station. We are the people who
-make the station happen after the speeches end.”
+Guild chair and elected Station Staff Representative; Ivo Marquez,
+clean-garage/maintenance safety steward; and Pia Stern, maintenance safety
+steward and Guild-adjacent worker who helps coordinate cross-department safety
+reports. Greta is direct, practical, not easily charmed, respectful of the
+station but willing to challenge senior staff. Ivo’s line: “A tired technician
+is a maintenance fault with shoes.” Greta’s line: “We are not anti-station. We
+are the people who make the station happen after the speeches end.”
 
 Character reactions:
 
