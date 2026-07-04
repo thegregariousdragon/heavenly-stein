@@ -228,9 +228,7 @@ Oskar pointed at Meera.
 
 Meera brought up a restricted internal course-risk display.
 
-Not the public Himmelskrug Run map.
-
-Not the bright festival version with animated lines, sponsor-safe labels, and a cheerful rendering of The Last Pour that made civilians believe physics had agreed to be festive.
+This was not the public Himmelskrug Run map, not the bright festival version with animated lines, sponsor-safe labels, and a cheerful rendering of The Last Pour that made civilians believe physics had agreed to be festive.
 
 This was the working version.
 
@@ -254,13 +252,7 @@ Small hesitation.
 
 A line arriving after the pilot expected it.
 
-Then she layered in course-risk categories.
-
-Not race prediction.
-
-Not eligibility.
-
-Risk categories.
+Then she layered in the actual course-risk categories rather than race predictions or eligibility status.
 
 Kaltmond came first.
 
@@ -978,25 +970,11 @@ Oskar pointed toward the archive display.
 
 Sven looked from the pointer to *Opportunity Knocks*.
 
-The ship waited under the lights.
-
-Not cleared.
-
-Not promised.
-
-Not condemned.
-
-Surrounded by people who refused to love her carelessly.
+The ship waited under the lights—not cleared, not promised, and not condemned, but surrounded by people who refused to love her carelessly.
 
 Sven turned back to the archive.
 
-“Yes,” he said.
-
-Not loud.
-
-Not triumphant.
-
-Useful.
+“Yes,” he said, not loud or triumphant, but simply useful.
 
 Oskar returned to the work order. Rolf began muttering about fixture tolerances. Heinz began writing a flight-handling note so carefully that Feli only had to delete two sentences. Amara told someone in Flight Control that no, preliminary eligibility did not mean practice access, and yes, she would personally haunt the form queue if anyone pretended otherwise. Keisha sent soup status. Meera and Kiri rebuilt the archive mapping. Pavel labeled a file LAZY COW - TRANSLATED, then changed it to COMBINED TRANSITION DELAY PROFILE before Oskar could see.
 
@@ -1006,15 +984,7 @@ He allowed it.
 
 For now.
 
-On the handling pads, *Opportunity Knocks* remained powered down while the work began around her.
-
-Not a shrine.
-
-Not a miracle.
-
-Not a prize.
-
-A dangerous, beloved, repairable machine.
+On the handling pads, *Opportunity Knocks* remained powered down while the work began around her—not as a shrine, a miracle, or a prize, but as a dangerous, beloved, and repairable machine.
 
 And this time, Sven Andersen was not outside the glass waiting to be judged.
 

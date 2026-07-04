@@ -303,6 +303,30 @@ Der Himmelskrug's policy toward Veyr-bound travelers should be careful, multilin
 
 ## Soft canon expansion locations
 
+### Kaltmond
+
+**Status:** soft canon.  
+**Type:** barren moon along the Knotward Run course.  
+**Role:** Features a high-speed gravity-assisted slingshot through a restricted Flight Control corridor.
+
+### The Twins' Teeth
+
+**Status:** soft canon.  
+**Type:** asteroid gate along the Knotward Run course.  
+**Role:** An angled, offset asteroid gate requiring coordinated pitch, yaw, and roll to present a ship's narrowest profile at speed.
+
+### The Gauntlet
+
+**Status:** soft canon.  
+**Type:** high-precision course corridor.  
+**Role:** A sanctioned racecourse corridor after the Twins' Teeth that tests repeated rapid handling corrections under load.
+
+### The Last Pour
+
+**Status:** soft canon.  
+**Type:** course finish chicane.  
+**Role:** The named final chicane kink heading directly toward the Himmelskrug Run finish line.
+
 ### Vesta Crown
 
 **Status:** soft canon.  

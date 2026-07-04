@@ -236,11 +236,7 @@ Lower handle.
 
 Starship Garage side.
 
-Not public arrival.
-
-Not a tourist dock.
-
-Not shame, he told himself.
+This was lower-handle, Starship Garage side—not public arrival, not a tourist dock, and not shame, he told himself.
 
 Routing.
 
@@ -314,11 +310,7 @@ The power sag deepened for one cycle, recovered on the second, and made a noise 
 
 "Logged," Flight Control said. "Continue."
 
-No panic.
-
-No scolding.
-
-No sentimental encouragement.
+There was no panic, no scolding, and no sentimental encouragement—just the word logged.
 
 Just logged.
 
@@ -374,13 +366,7 @@ Not physically like a mouth. Sven disliked that his mind supplied the comparison
 
 The old freighter moved into the guidance field.
 
-Sven felt every delayed correction.
-
-Not bad.
-
-Not worsening.
-
-Not pretty.
+Sven felt every delayed correction—not bad or worsening, but not pretty either.
 
 He did not overcorrect.
 
@@ -478,11 +464,7 @@ Starship Garage: controlled ship access only.
 
 Restricted Works: restricted hazardous operations.
 
-No casual descent.
-
-No public shortcut.
-
-No behind-the-beer miracle.
+There was no casual descent, no public shortcut, and no behind-the-beer miracle for an unauthorized visitor.
 
 Callum had to admit the signage was good.
 
@@ -614,15 +596,7 @@ The attendant laughed, which was useful and therefore irritating.
 
 Callum cleared decontamination mist. It smelled faintly of citrus, metal, and institutional optimism. Customs confirmation took his bag scan, found clothing, toiletries, a public race scarf he had purchased because Ilya had said cover identities required sacrifice, and a data slate clean enough to insult the profession.
 
-He was released through the public gate into a controlled entrance corridor.
-
-Not directly into the taproom.
-
-Not directly into chaos.
-
-Corridor first.
-
-Then threshold.
+He was released not directly into the taproom or chaos, but into a controlled corridor first, then a threshold, before Hospitality Level 1 opened ahead.
 
 Then Hospitality Level 1 opened ahead.
 

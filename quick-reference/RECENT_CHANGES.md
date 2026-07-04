@@ -4,6 +4,21 @@
 
 Added the `heavenly-stein.code-workspace` file to the repository root to ensure the workspace configuration is backed up and available when switching machines.
 
+## Opportunity Knocks chronology promotion
+
+`Opportunity Knocks` is now the second locked event in the rebuilt active chronology.
+
+This promotion updates [`canon/12-story-chronology.md`](../canon/12-story-chronology.md), [`canon/09-station-leadership.md`](../canon/09-station-leadership.md), [`canon/10-governance-labor.md`](../canon/10-governance-labor.md), [`canon/05-ships.md`](../canon/05-ships.md), [`canon/07-colonies-and-locations.md`](../canon/07-colonies-and-locations.md), and relevant quick-reference files to establish the characters, ships, locations, and narrative consequences as active canon.
+
+Promoted chronology and worldbuilding facts:
+- Sven Andersen arrived with his family (Freya, Nora, and Ingrid) with the legendary racing ship *Opportunity Knocks* in the cargo bay of their old freighter *Last Good Haul*.
+- A disputed lien on *Opportunity Knocks* by Northstar Collateral Services resulted in coercive pressure by Mirador APG agents (Callum Dresk and Ilya Voren) near Services Level.
+- Crew Support (Tobin Yao) and Guild-adjacent Maintenance Safety (Pia Stern) witnessed and reported the coercion; Station Security detained Callum and Ilya, transferring them to IFP custody.
+- Garage Ops (Oskar Teague, Meera, Kiri, Pavel) and Engineering (Rolf Petersen) inspected *Opportunity Knocks*, identifying and resolving a control feedback delay caused by frame resonance.
+- Sven won the Himmelskrug Run on The Knotward Run course (featuring Kaltmond slingshot, The Twins' Teeth angled asteroid gate, The Gauntlet high-precision corridor, and the final Last Pour kink).
+- The 25 million credit prize satisfied the debt under Compliance (Mara Venn) oversight. The *Last Good Haul* was sold at a fair price to Tamsin and Keo Orr (who renamed it *Second Breakfast*).
+- *Opportunity Knocks* remains private family property in a protected Starship Garage berth with visual access by owner consent only. Sven joined the Garage Ops staff on a probationary clean-side diagnostic support track under Oskar Teague.
+
 ## Opening the Stein chronology start
 
 `Opening the Stein` is now the first locked event in the rebuilt active chronology.

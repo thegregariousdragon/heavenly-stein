@@ -6,7 +6,7 @@ This chapter draft does not create active canon or active chronology. It is work
 
 ## Opportunity Rests
 
-Oskar Teague refused to call it a shrine.
+A week after *Second Breakfast* departed, Oskar Teague refused to call it a shrine.
 
 “No,” he said.
 
@@ -36,11 +36,7 @@ Old frame.
 
 Freshly logged repairs.
 
-No active public display.
-
-No open access.
-
-No theatrical lighting, despite what three unauthorized race-week souvenir vendors had suggested in messages Feli had intercepted and handled with what she called professional restraint and Mara called useful menace.
+There was no active public display, no open access, and no theatrical lighting, despite what three unauthorized race-week souvenir vendors had suggested in messages Feli had intercepted and handled with what she called professional restraint and Mara called useful menace.
 
 The berth lights were practical.
 
@@ -108,9 +104,9 @@ Freya continued through the list.
 
 “Employee-owner conflict review active.”
 
-Rolf Petersen, who had been quiet beside the console with the expression of a structural engineer watching a good bracket finally meet a correct load path, spoke.
+Rolf Petersen, who had been quiet beside the console with the expression of a structural engineer watching a good bracket finally meet a correct load path, nodded.
 
-“Sven’s employment does not grant inspection authority over his own craft. He may participate as owner-representative under approved boundaries. He may not serve as sole diagnostic authority, clearance recommender, or maintenance approver where conflict exists.”
+“The system enforces the separation,” Rolf said. “Sven may participate as owner-representative under logged boundaries, but the diagnostic authority and clearance recommendation belong to the shift crew.”
 
 Sven nodded.
 
@@ -124,13 +120,7 @@ Sven gave that the respect it deserved.
 
 “Also fair.”
 
-Freya approved the settings one by one.
-
-Not quickly.
-
-Not ceremonially.
-
-Properly.
+Freya approved the settings one by one, not with ceremony or haste, but properly.
 
 When the final confirmation appeared, the berth status changed.
 
@@ -434,13 +424,7 @@ Continues.
 
 He liked it more than he expected.
 
-Freya, Ingrid, and Nora came to the protected viewing point after Sven’s shift release.
-
-Not to the working berth.
-
-Not onto the floor.
-
-Not as an exception smuggled through affection.
+Freya, Ingrid, and Nora came to the approved viewing point after Sven’s shift release, rather than the working berth or the floor itself, refusing any exception smuggled through affection.
 
 Keisha brought them through the approved route with a temporary family-access window and a privacy notation Feli had preemptively defended from anyone with a camera.
 

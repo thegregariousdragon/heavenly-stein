@@ -251,13 +251,7 @@ The part that touched him.
 
 “Do you believe that?”
 
-He looked at her then.
-
-Not offended.
-
-Not desperate.
-
-Tired enough to be honest.
+He looked at her then—not offended or desperate, but tired enough to be honest.
 
 “I am trying to. I think I believe it more than I would have six days ago.”
 
@@ -410,13 +404,7 @@ Yaw.
 
 Roll.
 
-The ship answered on time.
-
-Not perfectly smooth.
-
-Not showy.
-
-Honest.
+The ship answered on time—not perfectly smooth or showy, but honest.
 
 Amara watched the line return.
 
@@ -876,21 +864,11 @@ She laughed once, old and bright.
 
 In the cockpit, Sven sat strapped into the ship his grandfather had made loud, his father had made honest, and he had almost lost before learning how many people a safety system could include.
 
-*Opportunity Knocks* hummed around him.
-
-Not late.
-
-Not pretty.
-
-Honest.
+*Opportunity Knocks* hummed around him—not late, not pretty, but honest.
 
 The repaired feedback profile lived under his hands like a conversation that had stopped trying to flatter him.
 
-He moved his fingers once.
-
-Not an input.
-
-A greeting.
+He moved his fingers once, not as a control input, but as a simple greeting.
 
 The ship answered with the legal nothing of a safed pre-start state.
 

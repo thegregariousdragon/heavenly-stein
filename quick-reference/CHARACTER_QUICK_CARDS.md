@@ -195,6 +195,20 @@ Use these cards for fast scene drafting. For full details, see [`canon/17-charac
 - Notices: declaration gaps, biosecurity ambiguity, clever manifest wording.
 - Line: “Honesty is cheaper before the scan.”
 
+### Oskar Teague
+
+- Core: senior Starship Garage repair chief; calm, evidence-driven, hates "interesting."
+- Fingerprint: clamps procedure back into place when others get star-struck or panicked.
+- Notices: bad calibrations, frame resonance, structural shortcuts, lazy diagnostic profiles.
+- Line: “You know things. You do not know everything. People who confuse those become wreckage with opinions.”
+
+### Tobin Yao
+
+- Core: Crew Support Liaison under Keisha Bell; practical, alert, helpful.
+- Fingerprint: notices off-route activity and stands up for haulers.
+- Notices: creditor coercion, suspicious arrivals near Services, crew-rest workload drift.
+- Line: “A bad contract doesn't make a bully legal.”
+
 ## Governance, route, and media cast
 
 ### Greta Mahlberg
@@ -217,3 +231,10 @@ Use these cards for fast scene drafting. For full details, see [`canon/17-charac
 - Fingerprint: hears both the song and the liability.
 - Notices: tradition, public embarrassment risk, cultural respect versus flattery.
 - Line: “A tradition that cannot survive a safety review was already dying.”
+
+### Pia Stern
+
+- Core: maintenance safety steward / Guild-adjacent worker.
+- Fingerprint: corroborates safety threat patterns with quiet, locked-in resolve.
+- Notices: contractor overreach, safety shortcuts, hidden labor friction.
+- Line: “A safety warning isn't an opinion. It's a record.”

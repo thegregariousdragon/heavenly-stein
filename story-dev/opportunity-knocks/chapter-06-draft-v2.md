@@ -286,13 +286,7 @@ Rolf read it once.
 
 "Port-forward historical asymmetry," he said.
 
-Not *Opportunity Knocks*.
-
-Not Andersen.
-
-Not the Run.
-
-Port-forward historical asymmetry.
+He did not name *Opportunity Knocks*, the Andersen family, or the Run. He simply called it port-forward historical asymmetry.
 
 Feli could have kissed him professionally.
 

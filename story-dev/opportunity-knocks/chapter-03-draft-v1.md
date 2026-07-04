@@ -30,9 +30,7 @@ Small marks made people underestimate the cost of what they represented.
 
 That was what bothered Callum most.
 
-Not the debt. Debt was weather.
-
-Not the family. Families were leverage with names.
+He did not care about the debt, which was just weather, or the family, who were merely leverage with names.
 
 The problem was that Sven Andersen had left clean.
 

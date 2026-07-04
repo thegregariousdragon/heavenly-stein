@@ -151,9 +151,15 @@ liaison with New Bavaria and Anja Reiter, and making sure Heinz’s
 precedents do not accidentally become civilization. Avoid “Chief Legal
 Officer” unless she later becomes the station’s top lawyer.
 
+## Supporting Operational Cast
+
+Oskar Teague: Senior Starship Garage Repair Chief. High-performance systems specialist under Rolf Petersen's area. Calms systems, evidence-driven, and hates "interesting" problems.
+
+Tobin Yao: Crew Support Liaison. Worker under Keisha Bell's Port Services and Crew Support department. Practical, route-facing, and alert to security and compliance irregularities.
+
 Operational grouping: Command and crisis = Heinz, Feli, Rolf, Amara,
 Janelle, Clara/Klara, Anja, and relevant IFP contacts. Port, safety, and
-infrastructure = Amara, Janelle, Mara, Nikki, Rolf, Sanaa, Keisha.
+infrastructure = Amara, Janelle, Mara, Nikki, Rolf, Sanaa, Keisha, Oskar.
 Community, education, and public life = Priya, Elior, Karin, Feli,
-Tariq, Dr. Santos, Mateo. Diplomacy, research, and colony relations =
+Tariq, Dr. Santos, Mateo, Tobin. Diplomacy, research, and colony relations =
 Feli, Lian, Clara/Klara, Anja, Mara, Rowan, Nikki, Heinz when necessary.
