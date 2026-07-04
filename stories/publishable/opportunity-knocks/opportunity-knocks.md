@@ -1,8 +1,5 @@
 # Opportunity Knocks
 
-This is the assembled current draft of **Opportunity Knocks**, containing Chapters 1 to 20.
-
----
 
 ## Chapter 1: Last Good Haul
 
