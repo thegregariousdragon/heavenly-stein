@@ -84,6 +84,6 @@ If this draft group is promoted, the following facts must be added to the canoni
 
 To bring the draft up to a fully polished, connected state, I propose the following targeted edits:
 
-* **[MODIFY] [scene-08.md](file:///c:/Users/Shadow/Documents/heavenly-stein/story-dev/telemetry-of-a-savior/scene-08.md)**: Insert dialogue explaining the 18-hour delay (Clara's administrative hold and Feli's statement coordination in the Crown) to align the timeline with the veterans' transit.
-* **[MODIFY] [scene-10.md](file:///c:/Users/Shadow/Documents/heavenly-stein/story-dev/telemetry-of-a-savior/scene-10.md)**: Polish the telemetry readout logs to ensure they are screen-reader friendly and use high-contrast formatting.
-* **[MODIFY] [scene-12.md](file:///c:/Users/Shadow/Documents/heavenly-stein/story-dev/telemetry-of-a-savior/scene-12.md)**: Deepen the sensory details of the Werkbank's cold, dark asteroid interior to contrast with the warm copper lights of the Spare Tap in Scene 15.
+* **[MODIFY] [scene-08.md](../story-dev/telemetry-of-a-savior/scene-08.md)**: Insert dialogue explaining the 18-hour delay (Clara's administrative hold and Feli's statement coordination in the Crown) to align the timeline with the veterans' transit.
+* **[MODIFY] [scene-10.md](../story-dev/telemetry-of-a-savior/scene-10.md)**: Polish the telemetry readout logs to ensure they are screen-reader friendly and use high-contrast formatting.
+* **[MODIFY] [scene-12.md](../story-dev/telemetry-of-a-savior/scene-12.md)**: Deepen the sensory details of the Werkbank's cold, dark asteroid interior to contrast with the warm copper lights of the Spare Tap in Scene 15.
