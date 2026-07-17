@@ -1,6 +1,8 @@
 # Scene 5: Cloaked Flight
 
-In the Command Quadrant of the fixed civic cap, Flight Control was a dim, curved room dominated by the massive three-dimensional holoplot of the Fünfstromknoten. Hundreds of blue vectors—representing ore freighters, colony shuttles, and passenger cutters—streamed through the Knot, sorted into neat, automated queues.
+Heinz’s heavy boots did not pause on the residential carpets of Level 7. Taking the Command Core lift straight down to the Starship Garage, he bypassed the public decks entirely. The quiet, warm air of the Residential Level was instantly replaced by the low utility hum and metallic chill of Berth Nine-Alpha, where the massive Explorer *Lass ma einen bauen* sat clamped. Heinz boarded, sealed the airlock, and powered up the primary systems by memory, ignoring the flight boards.
+
+Three minutes later, up in the Command Quadrant of the fixed civic cap, the sudden state change registered. Flight Control was a dim, curved room dominated by the massive three-dimensional holoplot of the Fünfstromknoten. Hundreds of blue vectors—representing ore freighters, colony shuttles, and passenger cutters—streamed through the Knot, sorted into neat, automated queues.
 
 Amara Reid, the Chief Flight Control Officer, sat at the central command console. She was a Zion Drift native with a calm, melodic voice that had guided thousands of nervous pilots through the solar winds of Lichtbrunn. Tonight, she had a mug of spiced tea beside her, but she hadn't touched it. The news feeds were scrolling on her side monitor, and she could already feel the friction building in the approach queues.
 

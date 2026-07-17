@@ -1,6 +1,8 @@
 # Scene 13: Coordinating the Signal
 
-The Press Suite on Hospitality Level 1 was a sleek, soundproofed room paneled in dark brushed aluminum and clean, stone-like composite. The central wall was dominated by a three-screen broadcast array, currently displaying three active, high-bandwidth secure comm-links to the regional bureaus of Earth's major news networks.
+While the cutter *Nur Für Den Fall* was burning its engines on the return flight from the empty sector, Feli sat at the ship's secure comms console, her fingers moving quickly over the transponder links to coordinate the broadcast slots.
+
+Back on the station, in the Press Suite on Hospitality Level 1—a sleek, soundproofed room paneled in dark brushed aluminum and clean, stone-like composite—the stage was set. The central wall was dominated by a three-screen broadcast array, currently displaying three active, high-bandwidth secure comm-links to the regional bureaus of Earth's major news networks.
 
 Clara Obermeier stood at the primary console, her posture straight, her expression a mask of professional, legalistic calm. Beside her stood Major Timothy Ward. He had his dark green uniform buttoned to the neck, his service cap tucked beneath his left arm, presenting the absolute authority of the IFP Defense Forces.
 

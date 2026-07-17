@@ -1,5 +1,7 @@
 # Scene 11: Hunting the Cloak
 
+Rolf and Feli didn't wait for the services lift. Leaving Janelle and the veterans to secure the console, they hurried down the steel gantry stairs of the support bay directly to Berth Nine-Alpha where the cutter *Nur Für Den Fall* sat primed. Within minutes, the docking collar had hissed open, and the ship cleared the lock gates, slipping into the dark.
+
 The bridge of the cutter *Nur Für Den Fall* was compact, quiet, and bathed in the soft blue glow of the navigation displays. Unlike the massive, busy halls of the station, the ship felt self-contained and private. The only sound was the low, steady vibration of the twin fusion pre-heaters humming through the steel deck plates, a reassuring heartbeat in the deep black of space.
 
 Rolf Petersen sat in the pilot’s chair, his hands resting on the thruster consoles. He had initialized the command override, his personal codes bypass-linking Heinz's ownership files to grant full operational control.

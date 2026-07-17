@@ -1,5 +1,7 @@
 # Scene 7: Gate Vetting and Security Divert
 
+The glowing, stein-shaped silhouette that had dominated their viewports for hours finally resolved into the cold, physical reality of the upper handle connection.
+
 The Arrival Control Complex at Der Himmelskrug was a bright, white-walled bottleneck designed for absolute security, but tonight, the queue felt unusually long. Under the bright daylight-balanced arrays, hundreds of travelers—haulers in heavy grease-stained canvas jackets, families from the Tannenfall routes holding biosecurity clearance slips, and tourists looking up at the glowing signs—moved through the security lanes.
 
 At the front of Lane Three, Gideon Vance placed his canvas transit bag onto the conveyor belt. Behind him stood Klaus Huber and Soren Lind, their postures straight, their eyes scanning the security cameras with the quiet vigilance of men who had spent their youth in active combat zones.

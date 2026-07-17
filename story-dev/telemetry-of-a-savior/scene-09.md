@@ -1,6 +1,6 @@
 # Scene 9: The Liaison's Vetting
 
-The heavy steel door of the support bay slid open with a sharp, pneumatic sigh.
+Inside the bay, the diagnostics screen flickered as the console’s security protocols reacted to the approaching liaison signature. Gideon shifted his grip on the helmet bag, and Janelle stepped away from the console just as the heavy steel door of the support bay slid open with a sharp, pneumatic sigh.
 
 Clara Obermeier, the station's Director of Legal-Cultural Affairs, stepped through the threshold first. She was a sharp-featured New Bavarian woman who wore a tailored gray coat, her dark hair pinned up in a professional twist. Behind her came Major Timothy Ward.
 

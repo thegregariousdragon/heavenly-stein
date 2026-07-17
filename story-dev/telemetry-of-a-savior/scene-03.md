@@ -1,5 +1,7 @@
 # Scene 3: Gossip on the Taproom Floor
 
+While Gideon Vance was still cycling through the airlock of his outbound shuttle at Port Irie, the first fragments of the Dallas news packet finished their journey across the Lichtbrunn light-speed routing delay, hitting the personal slates of every off-duty crew member and traveler on the station.
+
 Hospitality Level 1 was designed to feel like an orbital translation of old Munich, but tonight, the warmth of the space was cracking under the pressure. The main taproom was a massive, vaulted hall of white plaster and dark, heavy oak tables, lit by the amber glow of brass lanterns. Behind the long bar, three giant copper serving tanks—each holding two thousand liters of freshly conditioned Himmelskrug lager—gleamed under the spotlights. Normally, the room was filled with the comfortable clink of heavy glass steins and the rich, bready aroma of fresh pretzels. Tonight, the air smelled of spilled beer, nervous sweat, and a dozen competing arguments.
 
 The *Frontier Truthline* broadcast had ended ten minutes ago, but its ghost remained on every screen. While Felicia's team had successfully blocked the station's public displays from repeating the segment, they couldn't touch the personal data slates of the customers. Dozens of glowing blue screens sat on the oak tables, repeating the clip of Harlan Briggs on a loop.

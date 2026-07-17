@@ -1,12 +1,12 @@
 # Scene 8: The Encryption Barrier
 
-The Engineering support bays of the Starship Garage were cold, spacious, and filled with the low-frequency hum of heavy machinery. Overhead, massive yellow gantry cranes hung silent from the steel ceiling grid, and the air carried the clean, sharp scents of machine oil, hydraulic fluid, and ozone. Tool chests the size of industrial storage crates lined the walls, their drawers packed with calibrated torque wrenches, laser alignment guides, and diagnostic probes.
+The echoing steel grates of the crew-service corridor ended at a heavy, automated pressure door. Janelle Okonkwo swiped her security slate, and the door hissed open, admitting the group directly into the cold, spacious depths of the Garage support bays.
 
-Rolf Petersen stood at a central workbench, a high-end diagnostic console glowing amber before him. Felicia Brandt stood beside him, her personal slate active as she monitored the rising traffic in the station’s civic channels. Both were wearing their utility flight jackets, ready to head down to the cutter berth where the *Nur Für Den Fall*’s pre-heaters were cycling.
+The bay was filled with the low-frequency hum of heavy machinery and the clean, sharp scents of machine oil, hydraulic fluid, and ozone. Overhead, massive yellow gantry cranes hung silent from the steel ceiling grid, and tool chests the size of industrial storage crates lined the walls.
 
-The heavy sliding door to the bay hissed open, and Janelle Okonkwo stepped inside, carrying the padded canvas bag. Behind her came the three veterans.
+Rolf Petersen stood at a central workbench, a high-end diagnostic console glowing amber before him. Felicia Brandt stood beside him, her eyes shadowed with exhaustion. The eighteen-hour delay had been a grueling trial of patience—Feli had spent the entire night in the Crown coordinating statement holds to keep the media feeds from reporting Heinz’s departure as a flight from justice, while Clara Obermeier had placed a temporary administrative hold on the cutter's flight clearance to prevent the board from tracing their destination. They were finally ready to head down to the cutter berth where the *Nur Für Den Fall*’s pre-heaters were cycling.
 
-Rolf looked up, his brow furrowing. He set his tools down on the console. "Gideon? Klaus?" He walked around the bench, wiping his hands on a rag. "I haven't seen you since we were sitting in that Munich rehab clinic three years ago. What are you doing at the Knot?"
+Rolf looked up, his brow furrowing as he set his tools down on the console. "Gideon? Klaus?" He walked around the bench, wiping his hands on a rag. "I haven't seen you since we were sitting in that Munich rehab clinic three years ago. What are you doing at the Knot?"
 
 "We came to clear the Captain's name, Rolf," Gideon Vance said, stepping up to the workbench. He nodded toward Feli, who was watching him with a quiet, intense curiosity. "You must be Felicia. The Captain... he spoke of you. When he was able to speak."
 
