@@ -1,6 +1,6 @@
 # Scene 6: Vets in Transit
 
-Three separate ships, burning along three different trade routes, carried the three remaining survivors of the 14th Combat Engineering Detachment toward the Knot.
+While Rolf spent the next eighteen hours manually clearing the cutter’s administrative holds and calibrating the passive sensor arrays to trace Heinz's cloaked jump, three separate ships, burning along three different trade routes, carried the three remaining survivors of the 14th Combat Engineering Detachment toward the Knot.
 
 On the Zion Drift Route, the shuttle *Sunny Horizon* was a loud, warm, and crowded vessel. The passenger deck was a tangle of hammocks, cargo netting, and portable coolers. The air carried the scent of roasted peppers, sea-salt plantains, and the rich, herbal smoke of off-duty crewmen. A steel-pan track played from a passenger's personal deck, the rhythm bouncing off the low bulkheads.
 

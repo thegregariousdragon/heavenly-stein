@@ -1,6 +1,8 @@
 # Scene 15: Bestowing the Valor
 
-The Spare Tap, located two corridors behind the Hospitality Level 2 brewery service level, was completely isolated from the noise of the public station. Behind a heavy, staff-only pressure door, the private off-shift bar was warm, copper-lit, and comfortably unpolished. The bar itself was built from retired, dented copper tank-paneling, and the walls were lined with scratched festival signs, retired tap handles, and a staff-only photo wall showing years of quiet, behind-the-scenes Himmelskrug history. On the shelf behind the counter sat a row of personal ceramic mugs, none of which had been washed by anyone but their owners.
+When the public noise and celebrations on Hospitality Level 1 finally subsided, the inner circle quietly retreated back-of-house. They took the cargo lift down to Level 2 and slipped behind the heavy, staff-only pressure door, bypassing the public food halls entirely.
+
+The Spare Tap, located two corridors behind the Hospitality Level 2 brewery service level, was completely isolated from the noise of the public station. The private off-shift bar was warm, copper-lit, and comfortably unpolished. The bar itself was built from retired, dented copper tank-paneling, and the walls were lined with scratched festival signs, retired tap handles, and a staff-only photo wall showing years of quiet, behind-the-scenes Himmelskrug history. On the shelf behind the counter sat a row of personal ceramic mugs, none of which had been washed by anyone but their owners.
 
 Tonight, the room was locked to the public, reserved for a small, private gathering.
 

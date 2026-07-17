@@ -1,5 +1,7 @@
 # Scene 14: The Broadcast and Rebuilding
 
+The top of the hour arrived. In the main taproom of Hospitality Level 1, the crowd was looking up at the monitors as the local entertainment feeds suddenly cut out, replaced by a gray test pattern.
+
 The tension on Hospitality Level 1 had reached a low, static hum. The taproom was packed to the doors, but the shouting matches had died down. Haulers and pilots sat in tight groups, their eyes darting between their personal data slates and the large screens mounted above the long oak bar.
 
 At a corner table, Staff Sergeant Gideon Vance, Sergeant Klaus Huber, and Corporal Soren Lind sat in silence, their empty steins before them. Janelle Okonkwo stood nearby, her arms crossed, her eyes tracking the room. Behind the bar, Mateo Alvarez was wiping down the copper taps, his movements slow and deliberate, while Lukas Schmitt stood near the serving tank windows, his hands buried in his pockets, unable to look at the customers.

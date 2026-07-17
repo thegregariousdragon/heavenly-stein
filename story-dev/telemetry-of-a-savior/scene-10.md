@@ -1,5 +1,7 @@
 # Scene 10: Telemetry of a Savior
 
+Rolf’s calloused thumb pressed the primary execution key. The console’s cooling fans whined, rising in pitch as the processor began to reconstruct the encrypted data stream.
+
 The central screen of the diagnostic console did not display a polished, cinematic video feed. It resolved into a stark, high-contrast tactical grid, the raw telemetry of an IFP combat HUD reconstructed from the fragmented sectors of Gideon’s scorched helmet. In the corner of the display, the military timestamp ran back three years, locked to the coordinates of a nameless ridge on the Bastion Meridian border.
 
 Rolf, Feli, Janelle, and Major Ward stood in absolute silence, their eyes fixed on the green-and-amber vectors. Beside them, the three veterans stood at attention, their breathing steady, their faces hardened against the ghosts now playing on the screen.

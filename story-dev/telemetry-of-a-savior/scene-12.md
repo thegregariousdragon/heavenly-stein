@@ -1,10 +1,10 @@
 # Scene 12: The Sanctuary of the Workbench
 
-Die Werkbank was built inside the hollowed-out shell of a dead iron asteroid, hidden deep within the solar dust clouds of the empty sector. The facility had no external lights, its black armored plating blending perfectly with the surrounding rock. Only a single, narrow docking collar marked the entrance.
+The cutter’s thrusters fired in short, precise bursts, matching velocity with the tumbling asteroid. Rolf guided the ship into the dark recess, the magnetic docking collar locking onto the asteroid's hidden mount with a hollow, echoing *thwack*.
 
-The cutter *Nur Für Den Fall* aligned with the dock, the magnetic seals locking together with a soft, echoing *clank*. The airlock cycled, and Rolf and Feli stepped through the hatch into the workshop.
+Die Werkbank was built inside the hollowed-out shell of a dead iron asteroid, hidden deep within the solar dust clouds of the empty sector. The facility had no external lights, its black armored plating blending perfectly with the surrounding rock. The airlock cycled, and Rolf and Feli stepped through the hatch, instantly hit by the cold, thin air of the workshop.
 
-The air inside the Werkbank was cold, smelling of raw iron, heavy cutting oils, and the sharp, dry scent of vaporized metal. Unlike the orderly garages of the station, the workshop was cluttered with the debris of frantic, unguided labor. A massive thruster casing from the *Lass ma einen bauen* lay dismantled on a hydraulic lift, surrounded by discarded socket heads and spilled coolant.
+It was freezing inside the asteroid—far colder than the climate-controlled decks of Der Himmelskrug. The air smelled of raw iron, heavy cutting oils, and the sharp, dry scent of vaporized metal, carrying a metallic chill that bit through their flight jackets. Unlike the orderly garages of the station, the workshop was cluttered with the debris of frantic, unguided labor. A massive thruster casing from the *Lass ma einen bauen* lay dismantled on a hydraulic lift, surrounded by discarded socket heads and spilled coolant.
 
 At the far end of the bay, a brilliant cascade of blue-white sparks illuminated the darkness.
 

@@ -1,10 +1,12 @@
 # Scene 4: The Long-Range Pressure
 
+Lukas didn't check the coolant loops. Leaving the damp, warm smell of the lower brewhouse behind, he hurried down the rear service corridor to the private Residential Core lift. His boots clicked fast against the quiet, carpeted floor of Level 7, the ambient circadian lighting dimmed to a soft evening amber as he approached his brother's door.
+
 Heinz’s private quarters on the Residential Level were a mixture of high-end aerospace workshop and traditional German home. The walls were clad in pale oak panels, and a small wooden accordion sat on a bench near a shelf lined with hand-turned brass gear couplings and ancient copper funnel molds. On the far wall, a single draft tap was mounted directly into the paneling, piped straight to the secondary conditioning cellars three levels below.
 
 Heinz sat on the edge of his bunk, his head in his hands. He had changed out of his public "BEER ME" shirt into a plain, heavy charcoal t-shirt. The discreet red titanium earpiece on his right ear sat on his nightstand, silent. His massive shoulders were hunched, making him look less like the towering founder of the station and more like a tired machine running on its final reserve loops.
 
-The door to his quarters hissed open, and Lukas stepped inside. He had taken off his rubber apron, but he still carried the smell of warm wort and the sharp, chemical tang of the cellar sanitizers. His face was flushed, his breathing shallow.
+The door to his quarters hissed open, and Lukas stepped inside. He still carried the smell of warm wort and the sharp, chemical tang of the cellar sanitizers. His face was flushed, his breathing shallow.
 
 "Mateo is keeping the floor from collapsing, but the taproom is a dry-dock fire," Lukas said, pacing the narrow space between the bunk and the workbench. "The independent haulers from the Tannenfall route are already talking about canceling their layover contracts. They think you're a fake, Heinz. They think the whole station is an IFP front run by a fraud."
 
