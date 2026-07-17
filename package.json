@@ -1,0 +1,14 @@
+{
+  "name": "heavenly-stein",
+  "version": "1.0.0",
+  "description": "Active canon and publishing workspace for The Heavenly Stein space-frontier saga",
+  "main": "pdf-build/build_pdf.js",
+  "type": "module",
+  "scripts": {
+    "lint": "markdownlint --config .markdownlint.json \"**/*.md\"",
+    "lint:fix": "markdownlint --fix --config .markdownlint.json \"**/*.md\""
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.45.0"
+  }
+}
