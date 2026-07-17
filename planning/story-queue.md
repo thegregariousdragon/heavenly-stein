@@ -6,7 +6,13 @@ Previous story drafts and previous plots are not retained in this package. New s
 
 ## Queue
 
-No stories are currently in active draft-only development.
+### Telemetry of a Savior
+
+- **Folder/Files**: [story-intake-honor.md](story-intake-honor.md) & [story-beat-sheet-honor.md](story-beat-sheet-honor.md)
+- **Description**: Frontier Truthline smears Heinz's military service record, prompting a group of veterans he served with to bring encrypted helmet-cam footage to the station to prove his actions saved their lives.
+- **Next step**: Draft the outline/prose.
+
+
 
 ### Published Stories
 
