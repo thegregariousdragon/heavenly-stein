@@ -26,3 +26,9 @@ ENV/
 *.mobi
 *.docx
 *.odt
+
+# Node dependencies
+node_modules/
+
+# Generated compiler outputs
+pdf-build/*.html

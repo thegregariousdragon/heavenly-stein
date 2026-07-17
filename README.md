@@ -32,9 +32,9 @@ To work in this repository locally (either as a human writer or an AI assistant)
 
 1. **Git:** For version control.
 2. **GitHub CLI (`gh`):** Required for branch creation, pull requests, and merging changes according to the repository's branching model.
-3. **Deno:** Required for running local Markdown checks. You can run `deno task lint` to scan for formatting/accessibility issues, or `deno task lint:fix` to automatically correct them.
+3. **Node.js (LTS):** Required for running local Markdown checks and compilation scripts. Run `npm install` to install dependencies, then `npm run lint` to scan for formatting/accessibility issues, or `npm run lint:fix` to automatically correct them.
 4. **Pandoc:** Required for generating reader-facing publication files (like EPUB or PDF) from the Markdown source.
-5. **Python:** Required for executing custom utility scripts and story development helper tools.
+5. **Python:** Required for executing custom utility scripts and story development helper tools (must be installed at the user level or configured in your environment path).
 
 ## Using this repo with AI
 

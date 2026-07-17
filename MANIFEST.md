@@ -52,67 +52,8 @@ Active canon preserves worldbuilding, station layout, mechanics, law/economy/cor
 
 ## Included story-development files
 
-- `story-dev/opportunity-knocks/intake-v1.md`
-- `story-dev/opportunity-knocks/beat-sheet-v1.md`
-- `story-dev/opportunity-knocks/chapter-outline-v1.md`
-- `story-dev/opportunity-knocks/pov-map-v1.md`
-- `story-dev/opportunity-knocks/chapter-01-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-02-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-02-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-02-tightening-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-03-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-03-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-04-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-04-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-05-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-05-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-05-tightening-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-06-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-06-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-07-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-07-draft-v3.md`
-- `story-dev/opportunity-knocks/chapter-08-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-08-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-09-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-09-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-09-draft-v3.md`
-- `story-dev/opportunity-knocks/chapter-10-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-10-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-10-draft-v3.md`
-- `story-dev/opportunity-knocks/chapter-11-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-11-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-12-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-12-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-12-draft-v3.md`
-- `story-dev/opportunity-knocks/chapter-12-tightening-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-13-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-13-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-14-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-14-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-15-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-15-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-16-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-16-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-16-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-16-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-17-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-17-draft-v2.md`
-- `story-dev/opportunity-knocks/chapter-17-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-18-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-18-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-18-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-19-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-19-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-19-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/chapter-20-scene-plan-v1.md`
-- `story-dev/opportunity-knocks/chapter-20-draft-v1.md`
-- `story-dev/opportunity-knocks/chapter-20-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/review-pass-v1.md`
-- `story-dev/opportunity-knocks/review-pass-v2.md`
-- `story-dev/opportunity-knocks/full-arc-polish-pass-v1.md`
-- `story-dev/opportunity-knocks/current-draft-index-v1.md`
-- `story-dev/opportunity-knocks/current-draft-readthrough-v1.md`
-- `story-dev/opportunity-knocks/candidate-canon-v1.md`
+No active story development drafts are currently in progress. Draft files for `Opportunity Knocks` were pruned following its publication and promotion to active chronology.
+
 
 ## Removed from this package
 
