@@ -568,6 +568,12 @@ Partner colonies such as New Bavaria, Zion Drift, Tannenfall, and Relay Haven pr
 
 IFP Bastion Meridian is the secured rapid-response installation where Heinz's major combat ships are normally based. Bastion Meridian is not a public station, hospitality port, or civilian hub. It is a hardened IFP facility built for combat readiness, emergency deployment, secure ship storage, rearming, maintenance, tactical coordination, and authorized personnel transport. Access requires valid authorization, destination acceptance, and IFP security clearance; Bastion Meridian can deny, delay, reroute, or lock down transport during security events.
 
+### Die Werkbank (The Workbench)
+
+- **Type:** private maker space and salvage workshop.
+- **Location:** unmapped sector of empty space within the dense solar dust clouds of the Lichtbrunn Approach. Built inside the hollowed-out shell of a dead iron asteroid, with armored plating blending into the rock.
+- **Access and coordinates:** highly restricted. It has no external lighting or active transponders. Accessible via a private coordinate offset key: **4-9-2-0-1-7**.
+
 ## Corporate geography seed rule
 
 When adding corporations, first decide where they grew up, what local problem they originally solved, what scale changed or corrupted, and what Der Himmelskrug needs from them, fears from them, or competes with them over.
