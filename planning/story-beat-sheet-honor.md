@@ -33,6 +33,11 @@ Parent Intake: [story-intake-honor.md](story-intake-honor.md)
 * **Plot**: Heinz unberths *Lass ma einen bauen* and flees the station.
 * **Action**: Amara Reid (Flight Operations) reports a sudden radar drop as Heinz cloaks the ship and exits traffic lanes toward Die Werkbank (The Workbench). In the empty Garage berth, Rolf discovers the ship is gone, while Feli finds the coordinate-offset note Heinz left specifically for her in his quarters.
 
+### Scene 5-B: The Board's Ultimatum (On-Station)
+* **Location**: Crown Administration suite.
+* **Plot**: The board reacts to Heinz's off-grid flight and the media smear.
+* **Action**: Clara and Feli face holographic projections of Elsbeth Ruun, Sima, and Mara Venn, who demand Heinz's suspension and threaten route audits. Clara negotiates an 18-hour window to find proof, placing an administrative hold on the cutter clearance while Feli coordinates statement holds.
+
 ---
 
 ## Act II: The Convergence and the Code (Scenes 6–10)

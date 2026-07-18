@@ -1,10 +1,10 @@
 # Scene 15: Bestowing the Valor
 
-When the public noise and celebrations on Hospitality Level 1 finally subsided, the inner circle quietly retreated back-of-house. They took the cargo lift down to Level 2 and slipped behind the heavy, staff-only pressure door, bypassing the public food halls entirely.
+When the public noise and celebrations on Hospitality Level 1 finally subsided, the inner circle quietly slipped away from the crowded taproom. They took the cargo lift down to Level 2 and passed through the heavy, staff-only pressure door, bypassing the public food halls entirely.
 
 The Spare Tap, located two corridors behind the Hospitality Level 2 brewery service level, was completely isolated from the noise of the public station. The private off-shift bar was warm, copper-lit, and comfortably unpolished. The bar itself was built from retired, dented copper tank-paneling, and the walls were lined with scratched festival signs, retired tap handles, and a staff-only photo wall showing years of quiet, behind-the-scenes Himmelskrug history. On the shelf behind the counter sat a row of personal ceramic mugs, none of which had been washed by anyone but their owners.
 
-Tonight, the room was locked to the public, reserved for a small, private gathering.
+Tonight, the space was locked even to the off-duty brewers and technicians who usually called it home, reserved for a small, private gathering.
 
 Heinz sat at the center table, wearing a comfortable, clean green flannel shirt, his red earpiece glinting under the copper pendant lights. His posture was relaxed, the heavy, defensive tension that had hunched his shoulders for years finally gone. Felicia sat beside him, her hand resting on his knee, while Rolf leaned back in a creaking wooden stool, a fresh pint of lager in his hand.
 
@@ -14,17 +14,27 @@ On the small wall monitor, a warm, slightly laggy trans-jump video link from Mai
 
 Major Timothy Ward stood at attention near the bar, accompanying a high-ranking officer from Bastion Meridian—General Donald Mercer. General Mercer was a gray-haired, battle-weary veteran whose uniform bore the heavy weight of command. He held a polished walnut box in his hands.
 
-General Mercer stepped forward, his boots striking the unpolished wooden floor of the bar.
+General Mercer stepped forward, his boots striking the unpolished wooden floor of the bar. He pulled a heavy, cream-colored document from the walnut box, unfolding it with a crisp, paper snap.
 
 "Captain Schmitt," General Mercer said, his voice deep, formal, and carrying a quiet, veteran authority that didn't need a microphone.
 
-Heinz stood up, his massive six-foot-six frame towering in the copper-lit room. He stood at attention, his eyes level, but his expression was calm.
+Heinz stood up, his massive six-foot-six frame towering in the copper-lit room. He stood at attention, his eyes level, but his expression was calm. At the side table, Gideon Vance, Klaus Huber, and Soren Lind stood up in unison, their boots clicking against the floorboards as they snapped to attention.
 
-"Under the authority of the IFP Defense Forces Sector Command," General Mercer continued, opening the walnut box to reveal the medal resting on blue velvet, "and in the presence of the men whose lives you carried off that ridge, it is my privilege to formally bestow upon you the IFP Star of Valor."
+General Mercer looked down at the document and began to read, his tone shifting into the measured, rhythmic cadence of a formal military record. 
 
-The medal was a heavy, eight-pointed star of polished silver and deep blue enamel, suspended from a blue-and-gold ribbon. General Mercer pinned it to the breast of Heinz’s flannel shirt, stepping back to offer a crisp, formal salute.
+"The Interstellar Frontier Protectorate Defense Forces, Sector Command, Bastion Meridian. Citation for the Star of Valor, awarded to Captain Heinrich Schmitt, Fourteenth Combat Engineering Detachment."
 
-At the side table, Staff Sergeant Gideon Vance, Sergeant Klaus Huber, and Corporal Soren Lind stood at attention, returning the salute.
+The room fell into an absolute, breathless silence. Over the comm-link, the distant cellar of Eisgrub-Bräu was motionless.
+
+"For conspicuous gallantry and intrepidity at the risk of his life, above and beyond the call of duty, on November 14, 2323. Following a catastrophic mortar ambush on the Bastion Meridian ridge that disabled all transport assets and inflicted fatal casualties on sixty percent of his detachment, Captain Schmitt, despite sustaining a compound femur fracture and a severe temporal cranial fracture, refused medical evacuation. When his unit’s defensive shield generator began to fail under continuous directed-energy fire, Captain Schmitt manually bypassed safety protocols, wiring his personal harness power directly into the trench defensive bus, sacrificing his own shields to protect his squad."
+
+Gideon Vance stared straight ahead, his single blue eye locked on the wall, his jaw set like granite as the words *fatal casualties* echoed in the small bar.
+
+"Under active enemy fire, and operating with severe visual and cognitive impairment from traumatic brain injury, Captain Schmitt repeatedly exposed himself to hostile target vectors to carry Corporal Soren Lind and drag Sergeant Klaus Huber and Staff Sergeant Gideon Vance to the evacuation shuttle. By his extraordinary heroism, technical ingenuity, and unyielding devotion to his crew, Captain Schmitt preserved the lives of his surviving men and upheld the highest traditions of the IFP Defense Forces."
+
+General Mercer folded the paper, set it in the box, and lifted the medal. The eight-pointed star of polished silver and deep blue enamel caught the warm light of the copper pendants. He pinned the blue-and-gold ribbon to the breast of Heinz’s green flannel shirt, stepped back, and offered a crisp, formal salute.
+
+Heinz returned the salute, his movement precise and unhurried. Behind him, the three veterans saluted in perfect alignment. 
 
 Heinz looked down at the medal, then at his three squadmates. He didn't make a grand, cinematic speech. He was a Schmitt, and he was an engineer; he spoke in the languages he knew.
 
