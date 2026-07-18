@@ -11,6 +11,10 @@ Full name: Heinrich “Heinz” Schmitt. He answers to Heinrich and Heinz.
 
 - Education: aerospace engineering at TUM in Munich.
 
+- Military service: Former Captain (Capt. / *Hauptmann*) in the 14th Combat Engineers, Interstellar Federation of Planets Defense Forces (IFP DF), serving from age 23 to 25. Awarded the **IFP Star of Valor** for the Bastion Meridian ridge rescue.
+
+- Wounds and physical trauma: Sustained a severe temporal cranial fracture (resulting in a six-week medically induced coma in Munich) and a compound femur fracture on the Bastion Meridian ridge. He walks with the aid of prototype harness servo-locks integrated into his personal harness.
+
 - Appearance: 6 foot, 6 inches tall, very large/heavily muscled build,
   broad shoulders, deep chest, trim waist, defined abs, powerful long
   legs, very large hands, fair skin, wavy brown hair, dark expressive
@@ -24,7 +28,7 @@ Full name: Heinrich “Heinz” Schmitt. He answers to Heinrich and Heinz.
   leather personal combat power harness / weapon belt with large silver
   clips carrying three custom Schmitt-pattern directed-energy weapons:
   Field Carbine, Longbeam, and Scatterbeam, compact pale silver data
-  slate, black metal artifact container, pale gold nanite healer, Rolf’s
+  slate, black metal artifact container, pale gold nanite healer, the IFP Star of Valor (kept in his private quarters, pinned to his green flannel shirt for formal occasions), Rolf’s
   handmade bong, Feli-associated alpenhorn, accordion.
 
 - Device continuity: the right-wrist device is a custom high-end wristpad,

@@ -53,6 +53,22 @@ Key locked event facts:
 - Sven won the first-place prize of 25 million credits. Under Freya's strict document review and Compliance (Mara Venn) oversight, the Northstar debt was satisfied, the lien was extinguished, and *Last Good Haul* was sold at a fair price to Tamsin and Keo Orr (who renamed it *Second Breakfast*).
 - *Opportunity Knocks* remains private Andersen family property, resting in a protected Starship Garage berth with visual access by owner consent only and no public physical access. Sven joined the Garage Ops staff on a probationary clean-side diagnostic support track under Oskar Teague, subject to strict employee-owner conflict review.
 
+### 3. `Telemetry of a Savior`
+
+`Telemetry of a Savior` is the third locked event in the rebuilt active chronology.
+
+It covers a targeted media smear campaign by *Frontier Truthline* accusing Captain Heinz Schmitt of stolen valor, Heinz's brief emotional retreat to *Die Werkbank*, the arrival of the surviving members of his combat engineering squad with encrypted telemetry, and the verification and broadcast of the M-9 logs that cleared his name and led to the formal presentation of the IFP Star of Valor.
+
+Key locked event facts:
+
+- A targeted news segment on *Frontier Truthline* claimed Heinrich Schmitt's IFP Defense Forces record was a fraud, citing an empty search in the unclassified public registries.
+- Heinz retreated to *Die Werkbank* aboard *Lass ma einen bauen*, leaving a coordinate offset key on an Eisgrub-Bräu coaster for Felicia Brandt. Clara Obermeier negotiated an 18-hour window with the Governing Board and Compliance Director Mara Venn to find proof before a suspension vote was cast.
+- Disabled veterans Gideon Vance (former SSgt, Zion Drift cargo supervisor), Klaus Huber (former Sgt, New Bavaria), and Soren Lind (former Cpl, Tannenfall) arrived at Der Himmelskrug with a scorched M-9 combat helmet containing encrypted tactical telemetry of the rescue on the Bastion Meridian ridge.
+- Chief Janelle Okonkwo vetted the veterans and brought them down to the Starship Garage via service corridors to prevent public attention.
+- Rolf Petersen fused micro-wire bypasses to the helmet's melted motherboard, and Major Timothy Ward (IFP military liaison) authorized the Aegis-7 decryption token under local inquiry protocols.
+- The raw telemetry (biometric trauma, harness servo-locking, shield-to-grid power routing, and field-modified laser carbine cooling flushes) was verified by Major Ward and broadcast simultaneously across major networks (*INN*, *Galaxy News*, *Civic Meridian*).
+- General Donald Mercer of the IFP Defense Forces formally presented Heinz with the **IFP Star of Valor** in a private, staff-only ceremony at the Spare Tap on Hospitality Level 2, with Heinz's family participating via video link from Mainz, Germany.
+
 ## Current-status facts that remain active
 
 These are not old story chronology; they are baseline setting status unless a later canon update changes them.

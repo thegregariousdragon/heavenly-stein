@@ -157,6 +157,16 @@ Oskar Teague: Senior Starship Garage Repair Chief. High-performance systems spec
 
 Tobin Yao: Crew Support Liaison. Worker under Keisha Bell's Port Services and Crew Support department. Practical, route-facing, and alert to security and compliance irregularities.
 
+## External Liaisons and Contacts
+
+Major Timothy Ward: IFP military liaison from Bastion Meridian. A stiff-backed, procedural officer who handles official customs audits and military-civilian coordination at The Knot.
+
+Gideon Vance: Former IFP Staff Sergeant, 14th Combat Engineers. A Zion Drift native and disabled veteran (missing left arm, wears a black eye patch over puckered thermal scars) who works as a cargo supervisor at Port Irie.
+
+Klaus Huber: Former IFP Sergeant, 14th Combat Engineers. A broad-shouldered New Bavarian veteran who lives on the New Bavaria route.
+
+Soren Lind: Former IFP Corporal, 14th Combat Engineers. A quiet, narrow-shouldered Tannenfall native who works as an agricultural inspector on the Tannenfall route.
+
 Operational grouping: Command and crisis = Heinz, Feli, Rolf, Amara,
 Janelle, Clara/Klara, Anja, and relevant IFP contacts. Port, safety, and
 infrastructure = Amara, Janelle, Mara, Nikki, Rolf, Sanaa, Keisha, Oskar.

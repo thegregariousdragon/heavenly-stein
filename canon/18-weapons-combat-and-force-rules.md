@@ -164,6 +164,8 @@ Limits:
 - stun mode is unreliable through armor or active shields;
 - lethal setting is never casual in station spaces.
 
+- **Design origin:** The weapon evolved directly from a field-modified standard-issue IFP laser carbine. During his combat service on the Bastion Meridian ridge, Heinz bypassed the thermal safety limiters and routed external cooling bypass tubes through his harness to keep the weapon firing at 1400°C without melting, proving the viability of the integrated cooling loops that define the custom Schmitt-pattern weapons today.
+
 Informal nickname option: **Die Vernünftige**, “the sensible one.”
 
 ### Schmitt Pattern Longbeam

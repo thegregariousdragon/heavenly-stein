@@ -22,7 +22,7 @@ Heinz stood up, his massive six-foot-six frame towering in the copper-lit room. 
 
 General Mercer looked down at the document and began to read, his tone shifting into the measured, rhythmic cadence of a formal military record.
 
-"The Interstellar Frontier Protectorate Defense Forces, Sector Command, Bastion Meridian. Citation for the Star of Valor, awarded to Captain Heinrich Schmitt, Fourteenth Combat Engineering Detachment."
+"The Interstellar Federation of Planets Defense Forces, Sector Command, Bastion Meridian. Citation for the Star of Valor, awarded to Captain Heinrich Schmitt, Fourteenth Combat Engineering Detachment."
 
 The room fell into an absolute, breathless silence. Over the comm-link, the distant cellar of Eisgrub-Bräu was motionless.
 
