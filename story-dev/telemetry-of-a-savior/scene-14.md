@@ -34,6 +34,14 @@ In the Himmelskrug taproom, the video finished with the Captain dragging himself
 
 The silence in the taproom was absolute.
 
+For a few long seconds, nobody spoke. The raw brutality of the imagery hung in the air, almost too large for the room's warm Munich facade to contain.
+
+At a table near the draft lines, one of the independent haulers who had been loudest in his accusations muttered, "Could be simulated. You can buy a clean database. Anyone can build a fake telemetry overlay."
+
+Gideon Vance turned his head, his single blue eye locking onto the speaker. He didn't raise his voice, but the steel in it silenced the immediate area. "I sat in that trench, son. I watched my arm dissolve in the dust. That's my helmet's hardware serial in the corner of that overlay. If you think that's a simulation, you're welcome to step out to the hangar and scan the puckers on my shoulder."
+
+The hauler flushed, looking down at his hands, the table falling silent.
+
 A few pilots at the center bar, who had spent the last day muttering about border panic and beer kings, stared down at their drinks in silent, flushed shame. One of them slowly took off his utility cap, resting it on the counter without a word.
 
 The private elevator at the side of the taproom hissed open.
@@ -56,9 +64,15 @@ Lukas pushed through the crowd, his eyes red. He stopped in front of Heinz, his 
 
 Heinz reached out, his massive hand landing on Lukas’s shoulder, giving it a reassuring squeeze. "It’s alright, Lukas. You were protecting the beer. The process was sound. A good brewer always checks the labels."
 
-Clara Obermeier, Elsbeth Ruun, and Sima approached them next. Elsbeth, the Tannenfall representative who had pushed for Heinz to step aside, bowed her head. "We acted with procedural caution, Captain Schmitt. But we owe you an apology. The integrity of your command is beyond question."
+Clara Obermeier and Mara Venn approached them next. Mara, the compliance director who had been ready to lock down the customs berths hours earlier, looked at Heinz with a quiet, professional respect. She held her slate, the screen showing that all registry flags had been cleared.
 
-"Procedural caution is necessary for a stable port, Elsbeth," Heinz said, his dry focus fully restored. "If the filters aren't clean, the draft lines fail. I accept the review."
+"The audit is canceled, Heinz," Mara said, her tone formal but sincere. "Tannenfall Compliance has officially logged the verification packets. And... I owe you an apology. We acted on the basis of public records, but we should have verified the classification blackouts before threatening a freeze."
+
+"Procedural caution is necessary for a stable port, Mara," Heinz said, his dry focus fully restored. "If the filters aren't clean, the draft lines fail. I accept the review."
+
+Clara smiled, tapping a notification on her own slate. "The board has officially withdrawn the suspension vote, Heinz. I just received a direct routing from Elsbeth and Sima. They’ve cleared the transit clearances, and Relay Haven is authorizing the release of the secondary funding slots."
+
+"Tell them the funding is appreciated," Heinz said, his mustache twitching. "But they are still not getting a private table in the VIP lounge."
 
 Feli stepped up beside him, her hand sliding into his. Heinz looked down at her, the exhaustion in his eyes replaced by a quiet, warm peace.
 

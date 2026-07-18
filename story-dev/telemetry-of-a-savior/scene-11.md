@@ -32,4 +32,4 @@ Suddenly, the navigation console emitted a soft, periodic chime. A faint, lens-l
 
 "I’ve got a displacement ripple," Rolf said, adjusting the sensor focus. "Two thousand kilometers out. He’s parked right at the edge of the Werkbank's local perimeter. He's cloaked, but the life-support vents are shedding heat."
 
-"Bring us in, Rolf," Feli said, buckling her harness. "Let's go talk to our Captain."
+"Bring us in, Rolf," Feli said, buckling her harness. "Let's go talk to Heinz."

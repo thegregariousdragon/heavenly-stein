@@ -22,7 +22,7 @@ On the holoplot, the blue vector of the massive Explorer accelerated away from t
 
 Once he reached the route exit point and verified safe separation from the civilian traffic, the blue icon flared red on Amara’s console, then vanished entirely from the sensor arrays. The automated system threw a warning banner across the holoplot: **TRANSPONDER DISCONNECTED. MASS DISPLACEMENT RIPPLE DETECTED. SENSOR LOSS.**
 
-Amara stared at the empty space on the plot. "He’s off-grid," she whispered, her voice tightening. She swiped her console, open-routing a secure message to Security and Comms. "Janelle, Feli. The Captain just ran the gate and cloaked at the sector boundary."
+Amara stared at the empty space on the plot. "He’s off-grid," she whispered, her voice tightening. She swiped her console, open-routing a secure message to Security and Comms. "Janelle, Feli. Heinz just ran the gate and cloaked at the sector boundary."
 
 ***
 
@@ -30,13 +30,11 @@ Down in the Starship Garage, Rolf Petersen stood on the yellow safety line of Be
 
 The berth was completely empty. The massive magnetic docking clamps hung loose from the ceiling, their indicator lights glowing a dull, inactive red. The hangar doors were still cycling shut, the heavy steel segments sliding together with a low, metallic groan that echoed through the high-ceilinged bay.
 
-***
+Rolf didn't look angry; he looked old. He walked slowly toward the center of the bay, the cold air from the uncoupled berth brushing against his face. He reached out, his calloused hand tracing the cold, yellow paint of the alignment guides on the deck. He looked up at the dangling umbilical line—disconnected without a diagnostic sequence, its safety valves snapped shut.
 
-Down in the Starship Garage, Rolf Petersen stood on the yellow safety line of Berth Nine-Alpha, his hands buried deep in the pockets of his grease-stained overalls.
+"Stubborn idiot," Rolf muttered to himself, shaking his head. "Always bypassing the shut-down cycles. One of these days you'll burn out a primary coil and you won't have a maker space to weld it back together."
 
-The berth was completely empty. The massive magnetic docking clamps hung loose from the ceiling, their indicator lights glowing a dull, inactive red. The hangar doors were still cycling shut, the heavy steel segments sliding together with a low, metallic groan that echoed through the high-ceilinged bay.
-
-Rolf didn't look angry; he looked old. He stared at the empty space where his best friend's ship had rested since they first opened the gates of the station. He pulled a small, brass-backed data slate from his pocket and tapped the screen, checking the garage's internal sensors. The energy signature was unmistakable: a high-output power dump from an outbound drive.
+He pulled a small, brass-backed data slate from his pocket and tapped the screen, checking the garage's internal sensors. The energy signature was unmistakable: a high-output power dump from an outbound drive.
 
 His wristpad chirped, displaying Feli’s priority caller ID. He accepted the audio link, slipping his red titanium earpiece into place. "Rolf here. I'm standing in Nine-Alpha. He’s gone."
 
@@ -66,4 +64,4 @@ She pulled it out. It was an old, faded coaster from Eisgrub-Bräu, the print sh
 
 "We can't let him run," Feli said, her voice turning to steel. "Frontier Truthline is already claiming his silence is an admission of guilt. If we don't bring him back with proof, they'll tear this station apart block by block. Meet me at the cutter berth. We are taking the *Nur Für Den Fall*."
 
-*"I'm already updating the command authorization,"* Rolf said. *"I'll get the pre-flight diagnostics ready. But Feli? He’s not going to want to talk. When Heinz closes that gate, he locks it from the inside."*
+*"I'm already updating the command authorization,"* Rolf said. *"I'll get the pre-flight diagnostics ready. But Feli? Clara is going to flag this departure the second we query the gate, and you've got to coordinate statement holds with the Crown before the media turns this into a sector-wide manhunt. We aren't going to clear this berth in a hurry. And even when we do... Heinz is not going to want to talk. When Heinz closes that gate, he locks it from the inside."*

@@ -22,7 +22,11 @@ He tapped his slate, sending the verified signature packets directly to the thre
 
 On the screens, the representatives looked down at their consoles as the green confirmation signals flashed across their monitors.
 
-"The signature is clean," Dalia Chen said from the Civic Meridian screen, her face neutral. "Under the Interstellar Broadcasters' Accord, a verified liaison signature on an active inquiry requires an immediate update. If the IFP is verifying the rescue and the injuries, the timeline is clear. We will run the raw feed. It fits our motto: 'Context before conclusion.'"
+Julian Karr frowned, zooming in on the cryptographic header. "This is an O-3 signature from a border liaison. Major, you're clearing active combat logs for public release. If the Bastion Command files a classification override tomorrow, Galaxy News will be facing a federal block."
+
+"The block will be on my desk, Mr. Karr," Ward said, his face like stone. "I have signed the release under emergency inquiry protocols. The data is unclassified the moment it enters this record. Run the feed, or explain to the veterans of the 14th why your network chooses to broadcast the smear but censor the validation."
+
+Dalia Chen was the first to nod. "The signature is clean," she said, her face neutral. "Under the Interstellar Broadcasters' Accord, a verified liaison signature on an active inquiry requires an immediate update. If the IFP is verifying the rescue and the injuries, the timeline is clear. We will run the raw feed. It fits our motto: 'Context before conclusion.'"
 
 From the audio console, patched through the secure long-range comms link of the cutter *Nur Für Den Fall* currently burning through the empty sector, Felicia Brandt’s voice came through the line, clear and commanding.
 
