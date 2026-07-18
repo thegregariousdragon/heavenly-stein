@@ -30,7 +30,7 @@ The room fell into an absolute, breathless silence. Over the comm-link, the dist
 
 Gideon Vance stared straight ahead, his single blue eye locked on the wall, his jaw set like granite as the words *fatal casualties* echoed in the small bar.
 
-"Under active enemy fire, and operating with severe visual and cognitive impairment from traumatic brain injury, Captain Schmitt repeatedly exposed himself to hostile target vectors to carry Corporal Soren Lind and drag Sergeant Klaus Huber and Staff Sergeant Gideon Vance to the evacuation shuttle. By his extraordinary heroism, technical ingenuity, and unyielding devotion to his crew, Captain Schmitt preserved the lives of his surviving men and upheld the highest traditions of the IFP Defense Forces."
+"Under active enemy fire, and operating with severe visual and cognitive impairment from traumatic brain injury, Captain Schmitt repeatedly exposed himself to hostile target vectors to carry Corporal Soren Lind and drag Sergeant Klaus Huber and Staff Sergeant Gideon Vance to the evacuation shuttle. By his extraordinary heroism, technical ingenuity, and unyielding devotion to his crew, Captain Schmitt preserved the lives of his surviving men and upheld the highest traditions of the Interstellar Federation of Planets Defense Forces."
 
 General Mercer folded the paper, set it in the box, and lifted the medal. The eight-pointed star of polished silver and deep blue enamel caught the warm light of the copper pendants. He pinned the blue-and-gold ribbon to the breast of Heinz’s green flannel shirt, stepped back, and offered a crisp, formal salute.
 
