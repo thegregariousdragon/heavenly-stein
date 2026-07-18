@@ -20,7 +20,7 @@ General Mercer stepped forward, his boots striking the unpolished wooden floor o
 
 Heinz stood up, his massive six-foot-six frame towering in the copper-lit room. He stood at attention, his eyes level, but his expression was calm. At the side table, Gideon Vance, Klaus Huber, and Soren Lind stood up in unison, their boots clicking against the floorboards as they snapped to attention.
 
-General Mercer looked down at the document and began to read, his tone shifting into the measured, rhythmic cadence of a formal military record. 
+General Mercer looked down at the document and began to read, his tone shifting into the measured, rhythmic cadence of a formal military record.
 
 "The Interstellar Frontier Protectorate Defense Forces, Sector Command, Bastion Meridian. Citation for the Star of Valor, awarded to Captain Heinrich Schmitt, Fourteenth Combat Engineering Detachment."
 
@@ -34,7 +34,7 @@ Gideon Vance stared straight ahead, his single blue eye locked on the wall, his 
 
 General Mercer folded the paper, set it in the box, and lifted the medal. The eight-pointed star of polished silver and deep blue enamel caught the warm light of the copper pendants. He pinned the blue-and-gold ribbon to the breast of Heinz’s green flannel shirt, stepped back, and offered a crisp, formal salute.
 
-Heinz returned the salute, his movement precise and unhurried. Behind him, the three veterans saluted in perfect alignment. 
+Heinz returned the salute, his movement precise and unhurried. Behind him, the three veterans saluted in perfect alignment.
 
 Heinz looked down at the medal, then at his three squadmates. He didn't make a grand, cinematic speech. He was a Schmitt, and he was an engineer; he spoke in the languages he knew.
 

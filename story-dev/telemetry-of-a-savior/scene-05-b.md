@@ -8,7 +8,7 @@ In the center of the room, two active holographic projection nodes hummed with s
 
 On the left node, the blue-tinted image of Elsbeth Ruun, the Tannenfall Board Representative, shimmered and twitched with trans-jump interference. She was a stern, graying woman, her holographic hand resting on a phantom desk. On the right node sat Sima, the Relay Haven Board Partner, her silk scarf casting a strange, monochromatic shadow in the projection.
 
-But the third actor in the room was not a flickering light. 
+But the third actor in the room was not a flickering light.
 
 Mara Venn, the Director of Compliance, paced the length of the oak table. The sharp, rapid *clack-clack-clack* of her physical leather boots on the hard wood floor cut through the quiet hum of the holopads, a solid, grounding rhythm. Mara was a thin, sharp-featured woman in a crisp, charcoal-gray uniform trimmed with silver compliance piping. The cold blue glow of the holograms reflected off the lenses of her thin spectacles as she tapped a physical data slate, the glass clicking under her fingernail.
 
@@ -16,7 +16,7 @@ Mara Venn, the Director of Compliance, paced the length of the oak table. The sh
 
 "The allegations are unverified, Elsbeth," Clara said, her voice cool, matching the temperature of the room. "Frontier Truthline is a commercial feed. They scraped a public database. That does not constitute a legal or administrative basis for route disruptions."
 
-Mara Venn stopped pacing. She set her data slate onto the oak table with a sharp, plastic *clack* and slid it toward Clara. The screen showed an active compliance checklist, glowing with red warning flags. 
+Mara Venn stopped pacing. She set her data slate onto the oak table with a sharp, plastic *clack* and slid it toward Clara. The screen showed an active compliance checklist, glowing with red warning flags.
 
 "It constitutes a compliance failure," Mara said, her physical voice clear, dry, and lacking the digital grain of the projections. The scent of her sharp, mint-flavored throat lozenge drifted across the table. "Under the Lichtbrunn Treaty, Section Four, any station operating as a regional trade node must maintain a certified leadership profile. If the founder's military record is blank, our biosecurity and customs clearances are subject to an immediate audit by the Tannenfall Consular Office. If they freeze the lanes, the Knot loses forty million credits a day in transit fees."
 
@@ -30,13 +30,13 @@ Mara Venn stopped pacing. She set her data slate onto the oak table with a sharp
 
 "What process, Felicia?" Sima asked through the speaker. "He won't even answer his comms."
 
-Clara stepped between Feli and Mara, her hand rising. The silver cuff links on her tailored gray coat caught the blue light of the holos. 
+Clara stepped between Feli and Mara, her hand rising. The silver cuff links on her tailored gray coat caught the blue light of the holos.
 
 "The local inquiry protocol," Clara said, her voice carrying the absolute, quiet authority of a director who knew every sub-clause of the station's charter. "Under Section Nine of the Treaty, as Director of Legal-Cultural Affairs, I have the authority to open a local civic inquiry into the origin of the Frontier Truthline files. That inquiry suspends any external board action for a standard administrative window."
 
 Elsbeth Ruun’s hologram leaned forward, the scan lines tightening. "How long?"
 
-"Eighteen hours," Clara said. 
+"Eighteen hours," Clara said.
 
 Mara Venn frowned, leaning over the table, her hands flat on the wood. "Eighteen hours is nothing, Clara. A standard database query to Bastion Meridian takes twenty-four hours just to route through the jump-gates."
 
