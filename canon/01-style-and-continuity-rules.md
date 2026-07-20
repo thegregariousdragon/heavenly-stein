@@ -102,14 +102,14 @@ Before naming a new one-off or supporting character, check current ensemble and 
 
 To maintain the universe's unique blend of high-stress logistics, mechanical tension, and grounded emotional reality, all stories must employ the "Dual-Engine" prose style:
 
-- **Action & Mechanical Sequences (The Kinetic Engine):** 
-  When describing high-stakes physical action, ship maneuvers, or mechanical failure, use short, rhythmic sentence structures. The prose should accelerate, mirroring adrenaline and sensory focus. Treat machinery, starships, and the physical environment as stubborn characters with their own distinct personalities, "arrogance," and demands. 
+- **Action & Mechanical Sequences (The Kinetic Engine):**
+  When describing high-stakes physical action, ship maneuvers, or mechanical failure, use short, rhythmic sentence structures. The prose should accelerate, mirroring adrenaline and sensory focus. Treat machinery, starships, and the physical environment as stubborn characters with their own distinct personalities, "arrogance," and demands.
   *Example: "He asked. The ship answered. On time."*
 
-- **Emotional & Consequential Sequences (The Weight Engine):** 
+- **Emotional & Consequential Sequences (The Weight Engine):**
   When dealing with trauma, consequence, or quiet personal reflection, slow the pacing down. Use longer, sensory-dense paragraphs to establish physical reality (e.g., the smell of vaporized metal, the freezing chill of a dead asteroid, the weight of a shattered femur). Heroism is not poetic; it is physically brutal and exhausting.
 
-- **Dialogue and Distinct Voices:** 
+- **Dialogue and Distinct Voices:**
   Avoid the trap of making every character sound equally witty and hyper-competent. Characters must have distinct, grounded voices rooted in their lived experience:
   - Bureaucrats (like Mara Venn or Clara) speak in procedure and legal structure.
   - Mechanics (like Oskar or Heinz) speak in load paths, tolerances, and brutal honesty.
