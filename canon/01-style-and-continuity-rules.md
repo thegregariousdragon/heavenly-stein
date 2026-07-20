@@ -97,3 +97,21 @@ Avoid same first names, near-homophones, visually similar names, or names likely
 Supporting-character names should preserve the project’s broad human cultural range. Germanic names are allowed and often appropriate, especially given the Bavarian/German spine of Der Himmelskrug, but they should not dominate the broader pool of one-off and supporting characters unless the story context specifically calls for it. Der Himmelskrug is a route hub serving many human cultures, colonies, crews, faiths, languages, and labor networks; guest names should actively help show that range. Across guest, visitor, freight, media, contractor, witness, victim, and support-character pools, vary naming origins, rhythms, surnames, and colony/route associations so the setting does not accidentally narrow into one cultural lane.
 
 Before naming a new one-off or supporting character, check current ensemble and recurring-character lists, especially station leadership, character quick cards, shorthand decoder, and recent story precedents.
+
+## Prose and Pacing Rule: The Dual-Engine Style
+
+To maintain the universe's unique blend of high-stress logistics, mechanical tension, and grounded emotional reality, all stories must employ the "Dual-Engine" prose style:
+
+- **Action & Mechanical Sequences (The Kinetic Engine):** 
+  When describing high-stakes physical action, ship maneuvers, or mechanical failure, use short, rhythmic sentence structures. The prose should accelerate, mirroring adrenaline and sensory focus. Treat machinery, starships, and the physical environment as stubborn characters with their own distinct personalities, "arrogance," and demands. 
+  *Example: "He asked. The ship answered. On time."*
+
+- **Emotional & Consequential Sequences (The Weight Engine):** 
+  When dealing with trauma, consequence, or quiet personal reflection, slow the pacing down. Use longer, sensory-dense paragraphs to establish physical reality (e.g., the smell of vaporized metal, the freezing chill of a dead asteroid, the weight of a shattered femur). Heroism is not poetic; it is physically brutal and exhausting.
+
+- **Dialogue and Distinct Voices:** 
+  Avoid the trap of making every character sound equally witty and hyper-competent. Characters must have distinct, grounded voices rooted in their lived experience:
+  - Bureaucrats (like Mara Venn or Clara) speak in procedure and legal structure.
+  - Mechanics (like Oskar or Heinz) speak in load paths, tolerances, and brutal honesty.
+  - Veterans (like Gideon) speak in gravel and survival.
+  Sharp, rapid-fire banter is permitted during operational crises (the "competent people working fast" rule), but in moments of grief, truth, or climax, dialogue must be plain, unpolished, and strictly in-character.
